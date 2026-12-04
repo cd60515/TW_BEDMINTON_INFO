@@ -1,13 +1,31 @@
 {
   "source": "PTT 羽球板",
   "sourceUrl": "https://www.ptt.cc/bbs/Badminton/index.html",
-  "updatedAt": "2026-12-04T15:58:06+08:00",
+  "updatedAt": "2026-12-05T04:53:30+08:00",
   "keepDays": {
     "group": 45,
     "market": 21,
     "news": 14
   },
   "items": [
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1796389012.A.F13.html",
+      "title": "[新聞] 湯優盃賽制大改引發反彈　印尼大馬等羽球",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "charles0939",
+      "postedAt": "2026-12-04T20:56:52+08:00"
+    },
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1796388876.A.EFF.html",
+      "title": "[新聞] 年終賽21分制最終戰9日開打　安洗瑩力拼",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "charles0939",
+      "postedAt": "2026-12-04T20:54:36+08:00"
+    },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1795837052.A.214.html",
       "title": "[新聞] 不只「15分制」上路！世界羽聯改革主要賽事　2027年起陸續引",
@@ -114,22 +132,6 @@
         "end": "21:30",
         "venue": "南港高中",
         "longTerm": true
-      }
-    },
-    {
-      "url": "https://www.ptt.cc/bbs/Badminton/M.1792425556.A.DBB.html",
-      "title": "[揪人] 10/24、25南港運動中心0800-1200",
-      "tag": "揪人",
-      "cat": "group",
-      "city": "臺北市",
-      "author": "naomilove",
-      "postedAt": "2026-10-19T23:59:16+08:00",
-      "group": {
-        "weekdays": [],
-        "start": "08:00",
-        "end": "12:00",
-        "venue": "南港運動中心",
-        "longTerm": false
       }
     }
   ]
