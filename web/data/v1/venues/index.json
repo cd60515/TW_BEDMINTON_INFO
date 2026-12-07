@@ -5,114 +5,114 @@
     "臺北市": {
       "slug": "taipei",
       "count": 155,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "新北市": {
       "slug": "new-taipei",
       "count": 131,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "基隆市": {
       "slug": "keelung",
       "count": 27,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "桃園市": {
       "slug": "taoyuan",
       "count": 130,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "新竹市": {
       "slug": "hsinchu-city",
       "count": 34,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "新竹縣": {
       "slug": "hsinchu-county",
       "count": 48,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "苗栗縣": {
       "slug": "miaoli",
       "count": 35,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "臺中市": {
       "slug": "taichung",
       "count": 145,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "彰化縣": {
       "slug": "changhua",
       "count": 82,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "南投縣": {
       "slug": "nantou",
       "count": 61,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "雲林縣": {
       "slug": "yunlin",
       "count": 64,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "嘉義市": {
       "slug": "chiayi-city",
       "count": 20,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "嘉義縣": {
       "slug": "chiayi-county",
       "count": 42,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "臺南市": {
       "slug": "tainan",
       "count": 121,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "高雄市": {
       "slug": "kaohsiung",
-      "count": 147,
-      "updatedAt": "2026-11-30"
+      "count": 148,
+      "updatedAt": "2026-12-07"
     },
     "屏東縣": {
       "slug": "pingtung",
       "count": 58,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "宜蘭縣": {
       "slug": "yilan",
       "count": 35,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "花蓮縣": {
       "slug": "hualien",
       "count": 38,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "臺東縣": {
       "slug": "taitung",
       "count": 30,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "澎湖縣": {
       "slug": "penghu",
       "count": 11,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "金門縣": {
       "slug": "kinmen",
       "count": 20,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "連江縣": {
       "slug": "lienchiang",
       "count": 0,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     }
   },
-  "updatedAt": "2026-11-30T09:06:05+08:00",
-  "total": 1434
+  "updatedAt": "2026-12-07T08:56:54+08:00",
+  "total": 1435
 }
