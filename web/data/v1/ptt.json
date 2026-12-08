@@ -1,13 +1,31 @@
 {
   "source": "PTT 羽球板",
   "sourceUrl": "https://www.ptt.cc/bbs/Badminton/index.html",
-  "updatedAt": "2026-12-08T10:04:21+08:00",
+  "updatedAt": "2026-12-09T02:33:27+08:00",
   "keepDays": {
     "group": 45,
     "market": 21,
     "news": 14
   },
   "items": [
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1796751882.A.D50.html",
+      "title": "[新聞] 無敵女王包辦雙料大獎！超越林丹、李宗",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "iamshana",
+      "postedAt": "2026-12-09T01:44:42+08:00"
+    },
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1796733423.A.28D.html",
+      "title": "[新聞] 「台灣一哥」周天成年終賽晚宴西裝帥氣登",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "charles0939",
+      "postedAt": "2026-12-08T20:37:03+08:00"
+    },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1796606376.A.8C7.html",
       "title": "[Live] 2026 杭州年終小組賽及晚宴頒獎典禮",
