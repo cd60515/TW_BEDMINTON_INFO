@@ -1,6 +1,6 @@
 {
   "apiVersion": "v1",
-  "generatedAt": "2026-12-07T16:20:17+08:00",
+  "generatedAt": "2026-12-08T10:04:42+08:00",
   "counts": {
     "venues": 1747,
     "videos": 117,
@@ -8,7 +8,7 @@
     "private": 312,
     "shops": 74,
     "clubs": 35,
-    "pickups": 443,
+    "pickups": 375,
     "lineGroups": 431,
     "threads": 0,
     "groups": 0,
@@ -53,9 +53,9 @@
       "count": 18
     },
     "line_groups.json": {
-      "sha": "931faf0208f0a4e4",
+      "sha": "84a4f48cbf324da0",
       "bytes": 183257,
-      "updatedAt": "2026-12-07T16:20:16+08:00",
+      "updatedAt": "2026-12-08T10:04:41+08:00",
       "count": 431
     },
     "link_status.json": {
@@ -65,10 +65,10 @@
       "count": null
     },
     "pickups.json": {
-      "sha": "c639eab0be034db8",
-      "bytes": 372713,
-      "updatedAt": "2026-12-07T16:20:08+08:00",
-      "count": 443
+      "sha": "74e072cf456cfd68",
+      "bytes": 317429,
+      "updatedAt": "2026-12-08T10:04:32+08:00",
+      "count": 375
     },
     "private_venues.json": {
       "sha": "54076629fdd5bead",
@@ -77,9 +77,9 @@
       "count": 312
     },
     "ptt.json": {
-      "sha": "32930f66f7f3ded3",
+      "sha": "cf19d3eba36f8150",
       "bytes": 4102,
-      "updatedAt": "2026-12-07T16:19:56+08:00",
+      "updatedAt": "2026-12-08T10:04:21+08:00",
       "count": 11
     },
     "shops.json": {
@@ -119,9 +119,9 @@
       "count": null
     },
     "venues/all.json": {
-      "sha": "581c2a6fbb300b6b",
+      "sha": "bcd541a9a57e26ae",
       "bytes": 486932,
-      "updatedAt": "2026-12-07T16:20:17+08:00",
+      "updatedAt": "2026-12-08T10:04:42+08:00",
       "count": 1747
     },
     "iplay": {
@@ -134,19 +134,19 @@
       "updatedAt": "2026-12-07T08:59:12+08:00"
     },
     "far": {
-      "updatedAt": "2026-12-07T16:20:08+08:00"
+      "updatedAt": "2026-12-08T10:04:32+08:00"
     },
     "grass": {
-      "updatedAt": "2026-12-07T16:20:08+08:00"
+      "updatedAt": "2026-12-08T10:04:32+08:00"
     },
     "line": {
-      "updatedAt": "2026-12-07T16:20:16+08:00"
+      "updatedAt": "2026-12-08T10:04:41+08:00"
     },
     "threads": {
       "updatedAt": "2026-11-06T07:30:52+08:00"
     },
     "ptt": {
-      "updatedAt": "2026-12-07T16:19:56+08:00"
+      "updatedAt": "2026-12-08T10:04:21+08:00"
     },
     "youtube": {
       "updatedAt": "2026-12-03T00:21:56+08:00"
