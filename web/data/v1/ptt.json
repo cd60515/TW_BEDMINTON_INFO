@@ -1,13 +1,31 @@
 {
   "source": "PTT 羽球板",
   "sourceUrl": "https://www.ptt.cc/bbs/Badminton/index.html",
-  "updatedAt": "2026-12-10T11:08:55+08:00",
+  "updatedAt": "2026-12-11T06:50:48+08:00",
   "keepDays": {
     "group": 45,
     "market": 21,
     "news": 14
   },
   "items": [
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1796911108.A.9A8.html",
+      "title": "[新聞] 男單A組大混戰！周天成晉級劇本很單純",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "zkow",
+      "postedAt": "2026-12-10T21:58:28+08:00"
+    },
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1796895840.A.C68.html",
+      "title": "[新聞] 決勝局只拿3分！宮崎友花差點直落二扳倒",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "charles0939",
+      "postedAt": "2026-12-10T17:44:00+08:00"
+    },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1796833187.A.F20.html",
       "title": "[新聞] 安洗瑩拚「單季12冠」　羽球年終賽首戰41",
@@ -97,15 +115,6 @@
       "city": "",
       "author": "iamshana",
       "postedAt": "2026-11-28T00:36:42+08:00"
-    },
-    {
-      "url": "https://www.ptt.cc/bbs/Badminton/M.1795621435.A.964.html",
-      "title": "[新聞] 比肩IU、Jennie和宋慧喬！安洗瑩入亞太",
-      "tag": "新聞",
-      "cat": "news",
-      "city": "",
-      "author": "iamshana",
-      "postedAt": "2026-11-25T23:43:55+08:00"
     },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1795399063.A.D90.html",
