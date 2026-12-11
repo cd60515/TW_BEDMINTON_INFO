@@ -1,13 +1,49 @@
 {
   "source": "PTT 羽球板",
   "sourceUrl": "https://www.ptt.cc/bbs/Badminton/index.html",
-  "updatedAt": "2026-12-11T06:50:48+08:00",
+  "updatedAt": "2026-12-11T23:12:10+08:00",
   "keepDays": {
     "group": 45,
     "market": 21,
     "news": 14
   },
   "items": [
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1797001014.A.FF7.html",
+      "title": "[Live] 2026 杭州年終賽與抽籤儀式 ft. 2027賽程",
+      "tag": "Live",
+      "cat": "news",
+      "city": "",
+      "author": "adamsuit",
+      "postedAt": "2026-12-11T22:56:54+08:00"
+    },
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1796995844.A.156.html",
+      "title": "[新聞] 周天成直落二21歲加拿大新星 第3度晉4強",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "charles0939",
+      "postedAt": "2026-12-11T21:30:44+08:00"
+    },
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1796986761.A.250.html",
+      "title": "[新聞] 輸在對手研究太透徹　挑戰紀錄失敗「球后",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "charles0939",
+      "postedAt": "2026-12-11T18:59:21+08:00"
+    },
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1796983657.A.1E3.html",
+      "title": "[新聞] 安洗瑩57連勝告終 「辛苦建立的紀錄崩",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "iamshana",
+      "postedAt": "2026-12-11T18:07:37+08:00"
+    },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1796911108.A.9A8.html",
       "title": "[新聞] 男單A組大混戰！周天成晉級劇本很單純",
@@ -131,42 +167,6 @@
         "start": "12:00",
         "end": "14:00",
         "venue": "三重運動中心",
-        "longTerm": true
-      }
-    },
-    {
-      "url": "https://www.ptt.cc/bbs/Badminton/M.1793008934.A.9FC.html",
-      "title": "[揪人] 長期（日）永吉國中0820-1220",
-      "tag": "揪人",
-      "cat": "group",
-      "city": "",
-      "author": "naomilove",
-      "postedAt": "2026-10-26T18:02:14+08:00",
-      "group": {
-        "weekdays": [
-          0
-        ],
-        "start": "08:20",
-        "end": "12:20",
-        "venue": "永吉國中",
-        "longTerm": true
-      }
-    },
-    {
-      "url": "https://www.ptt.cc/bbs/Badminton/M.1793008814.A.F4A.html",
-      "title": "[揪人] 長期（四）南港高中1930-2130",
-      "tag": "揪人",
-      "cat": "group",
-      "city": "臺北市",
-      "author": "naomilove",
-      "postedAt": "2026-10-26T18:00:14+08:00",
-      "group": {
-        "weekdays": [
-          4
-        ],
-        "start": "19:30",
-        "end": "21:30",
-        "venue": "南港高中",
         "longTerm": true
       }
     }
