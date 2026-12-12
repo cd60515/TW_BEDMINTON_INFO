@@ -1,13 +1,22 @@
 {
   "source": "PTT 羽球板",
   "sourceUrl": "https://www.ptt.cc/bbs/Badminton/index.html",
-  "updatedAt": "2026-12-11T23:12:10+08:00",
+  "updatedAt": "2026-12-12T17:39:11+08:00",
   "keepDays": {
     "group": 45,
     "market": 21,
     "news": 14
   },
   "items": [
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1797004770.A.DDB.html",
+      "title": "[新聞] 年終總決賽》周天成闖4強創最年長紀錄",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "iamshana",
+      "postedAt": "2026-12-11T23:59:30+08:00"
+    },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1797001014.A.FF7.html",
       "title": "[Live] 2026 杭州年終賽與抽籤儀式 ft. 2027賽程",
