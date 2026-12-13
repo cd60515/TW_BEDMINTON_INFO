@@ -1,13 +1,40 @@
 {
   "source": "PTT 羽球板",
   "sourceUrl": "https://www.ptt.cc/bbs/Badminton/index.html",
-  "updatedAt": "2026-12-13T12:31:04+08:00",
+  "updatedAt": "2026-12-14T05:42:49+08:00",
   "keepDays": {
     "group": 45,
     "market": 21,
     "news": 14
   },
   "items": [
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1797172327.A.E85.html",
+      "title": "[新聞] 從連輸兩場到決賽橫掃法漢奪總決賽冠軍",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "charles0939",
+      "postedAt": "2026-12-13T22:32:07+08:00"
+    },
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1797152119.A.0D6.html",
+      "title": "[新聞] 「謝蘇配」成絕響！大馬羽球名將28歲蘇偉",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "charles0939",
+      "postedAt": "2026-12-13T16:55:19+08:00"
+    },
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1797148552.A.637.html",
+      "title": "[新聞] 羽球年終賽》第2局只讓陳雨菲拿7分！王",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "iamshana",
+      "postedAt": "2026-12-13T15:55:52+08:00"
+    },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1797089720.A.DDF.html",
       "title": "[新聞] 羽球年終賽》止步4強仍寫台灣最佳紀錄",
