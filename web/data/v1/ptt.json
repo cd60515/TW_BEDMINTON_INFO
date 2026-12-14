@@ -1,13 +1,22 @@
 {
   "source": "PTT 羽球板",
   "sourceUrl": "https://www.ptt.cc/bbs/Badminton/index.html",
-  "updatedAt": "2026-12-14T16:27:46+08:00",
+  "updatedAt": "2026-12-14T22:13:12+08:00",
   "keepDays": {
     "group": 45,
     "market": 21,
     "news": 14
   },
   "items": [
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1797256969.A.A71.html",
+      "title": "[新聞] Out！超級500以上免線審　BWF新規上路ALCS啟用廢除球員挑戰",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "hihihihehehe",
+      "postedAt": "2026-12-14T22:02:49+08:00"
+    },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1797230166.A.449.html",
       "title": "[新聞] 選手、專家怎麼看羽球15分制？老將最開心",
