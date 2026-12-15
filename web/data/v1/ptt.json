@@ -1,13 +1,22 @@
 {
   "source": "PTT 羽球板",
   "sourceUrl": "https://www.ptt.cc/bbs/Badminton/index.html",
-  "updatedAt": "2026-12-14T22:13:12+08:00",
+  "updatedAt": "2026-12-15T21:58:46+08:00",
   "keepDays": {
     "group": 45,
     "market": 21,
     "news": 14
   },
   "items": [
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1797257899.A.B6B.html",
+      "title": "[新聞] 中斷57連勝、整季僅2敗都栽在王祉怡",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "charles0939",
+      "postedAt": "2026-12-14T22:18:19+08:00"
+    },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1797256969.A.A71.html",
       "title": "[新聞] Out！超級500以上免線審　BWF新規上路ALCS啟用廢除球員挑戰",
