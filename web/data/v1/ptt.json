@@ -1,13 +1,31 @@
 {
   "source": "PTT 羽球板",
   "sourceUrl": "https://www.ptt.cc/bbs/Badminton/index.html",
-  "updatedAt": "2026-12-20T13:06:35+08:00",
+  "updatedAt": "2026-12-20T20:23:40+08:00",
   "keepDays": {
     "group": 45,
     "market": 21,
     "news": 14
   },
   "items": [
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1797769193.A.64B.html",
+      "title": "[新聞] 下月起羽球改採「15分制」牽制球后安洗瑩",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "charles0939",
+      "postedAt": "2026-12-20T20:19:53+08:00"
+    },
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1797768697.A.4AB.html",
+      "title": "[新聞] 回憶11年前傷勢險毀職業生涯！辛度：那幾",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "charles0939",
+      "postedAt": "2026-12-20T20:11:37+08:00"
+    },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1797506155.A.3FB.html",
       "title": "[新聞] 為何拆夥邱相榤？王齊麟親揭關鍵　找新搭",
