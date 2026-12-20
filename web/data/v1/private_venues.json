@@ -1,12 +1,14 @@
 {
-  "updatedAt": "2026-12-14T16:32:16+08:00",
+  "updatedAt": "2026-12-21T06:09:46+08:00",
   "sources": [
     "Overture Maps",
     "OpenStreetMap",
     "網路整理"
   ],
   "attribution": "© Overture Maps Foundation（CDLA Permissive 2.0）、© OpenStreetMap contributors（ODbL）",
-  "failed": [],
+  "failed": [
+    "osm"
+  ],
   "items": [
     {
       "id": "ovt-2b7537f80d",
@@ -20,7 +22,7 @@
       "website": "https://www.facebook.com/118783818273083",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.88,
+      "confidence": 0.92,
       "_rev": {
         "city": "臺北市",
         "district": "中山區",
@@ -35,30 +37,27 @@
       ]
     },
     {
-      "id": "ovt-ff320786ab",
+      "id": "ovt-3662a9b1f6",
       "name": "Bonny Live 波力羽球",
       "city": "臺北市",
       "district": "中正區",
-      "address": "臺北市中正區羅斯福路四段70號",
+      "address": "臺北市中正區羅斯福路一段133號",
       "tel": "0800388080",
-      "lat": 25.014399,
-      "lng": 121.534386,
+      "lat": 25.028912,
+      "lng": 121.521355,
       "website": "https://www.bonny-live.com/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.78,
+      "confidence": 0.85,
       "_rev": {
         "city": "臺北市",
         "district": "中正區",
-        "road": "羅斯福路四段"
+        "road": "羅斯福路二段"
       },
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "Overture Maps"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-4968718735",
@@ -72,7 +71,7 @@
       "website": "https://www.facebook.com/203497802995953",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.87,
+      "confidence": 0.91,
       "_rev": {
         "city": "臺北市",
         "district": "內湖區",
@@ -81,10 +80,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-0e8e613cf1",
@@ -98,7 +94,7 @@
       "website": "http://www.victorsport.com.tw/index.html?s=2",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.95,
+      "confidence": 0.93,
       "_rev": {
         "city": "臺北市",
         "district": "南港區",
@@ -121,7 +117,7 @@
       "website": "https://www.facebook.com/2403657699865999",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.89,
+      "confidence": 0.9,
       "_rev": {
         "city": "臺北市",
         "district": "士林區",
@@ -144,7 +140,7 @@
       "website": "http://www.huachn.org/index.htm#news",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "臺北市",
         "district": "大同區",
@@ -167,7 +163,7 @@
       "website": "https://www.facebook.com/286885001433196",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.68,
+      "confidence": 0.71,
       "_rev": {
         "city": "臺北市",
         "district": "文山區",
@@ -202,30 +198,27 @@
       "facilities": "羽球場"
     },
     {
-      "id": "ovt-a1fc01571d",
-      "name": "羽球場",
+      "id": "ovt-b898e68d8a",
+      "name": "自強羽球場",
       "city": "臺北市",
-      "district": "信義區",
-      "address": "臺北市信義區象山市療步道",
+      "district": "中山區",
+      "address": "臺北市中山區圓山健行步道",
       "tel": "",
-      "lat": 25.027802,
-      "lng": 121.57515,
-      "website": "https://www.facebook.com/135718193297334",
+      "lat": 25.081308,
+      "lng": 121.528877,
+      "website": "https://www.facebook.com/101134088505311",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.71,
+      "confidence": 0.7,
       "_rev": {
         "city": "臺北市",
-        "district": "信義區",
-        "road": "象山市療步道"
+        "district": "中山區",
+        "road": "圓山健行步道"
       },
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "Overture Maps"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "web-8fdfc355",
@@ -259,11 +252,34 @@
       "website": "https://www.facebook.com/108077409040592",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.5,
+      "confidence": 0.56,
       "_rev": {
         "city": "臺北市",
         "district": "南港區",
         "road": "研究院路三段"
+      },
+      "kind": "private",
+      "rent": "付費",
+      "open": "",
+      "facilities": "羽球場"
+    },
+    {
+      "id": "ovt-d4982f9fc7",
+      "name": "羽球場",
+      "city": "臺北市",
+      "district": "大同區",
+      "address": "臺北市大同區重慶北路三段",
+      "tel": "",
+      "lat": 25.064999,
+      "lng": 121.513634,
+      "website": "https://www.facebook.com/135718193297334",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.71,
+      "_rev": {
+        "city": "臺北市",
+        "district": "大同區",
+        "road": "重慶北路三段"
       },
       "kind": "private",
       "rent": "付費",
@@ -277,12 +293,12 @@
       "district": "松山區",
       "address": "臺北市松山區民權東路四段",
       "tel": "",
-      "lat": 25.062344,
-      "lng": 121.556351,
+      "lat": 25.062143,
+      "lng": 121.556267,
       "website": "https://www.facebook.com/1593600567370879",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.77,
+      "confidence": 0.72,
       "_rev": {
         "city": "臺北市",
         "district": "松山區",
@@ -396,7 +412,7 @@
       "website": "https://www.facebook.com/182150278493078",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "新北市",
         "district": "三峽區",
@@ -419,7 +435,7 @@
       "website": "https://lin.ee/NL2ukTP",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.91,
+      "confidence": 0.93,
       "_rev": {
         "city": "新北市",
         "district": "三峽區",
@@ -458,14 +474,14 @@
       "name": "森域羽球運動會館",
       "city": "新北市",
       "district": "三重區",
-      "address": "新北市三重區中正北路560巷560巷57-13號",
+      "address": "新北市三重區中正北路560巷560巷",
       "tel": "0229889339",
       "lat": 25.069681,
       "lng": 121.470444,
       "website": "https://www.tiktok.com/@wingsmori",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.71,
+      "confidence": 0.77,
       "_rev": {
         "city": "新北市",
         "district": "三重區",
@@ -538,7 +554,7 @@
       "website": "https://www.facebook.com/101745072469418",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.95,
+      "confidence": 0.96,
       "_rev": {
         "city": "新北市",
         "district": "中和區",
@@ -561,7 +577,7 @@
       "website": "https://reurl.cc/zAOvye",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.95,
+      "confidence": 0.94,
       "_rev": {
         "city": "新北市",
         "district": "五股區",
@@ -619,6 +635,29 @@
       "facilities": "羽球場"
     },
     {
+      "id": "ovt-ffd3e9e8cd",
+      "name": "土銀訓練中心 羽球場",
+      "city": "新北市",
+      "district": "新店區",
+      "address": "新北市新店區竹林路23號",
+      "tel": "0223146633",
+      "lat": 24.951937,
+      "lng": 121.550865,
+      "website": "https://www.facebook.com/111043354010918",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.46,
+      "_rev": {
+        "city": "新北市",
+        "district": "新店區",
+        "road": "竹林路"
+      },
+      "kind": "private",
+      "rent": "付費",
+      "open": "",
+      "facilities": "羽球場"
+    },
+    {
       "id": "ovt-ea7a57547e",
       "name": "易羽球館",
       "city": "新北市",
@@ -630,7 +669,7 @@
       "website": "https://www.facebook.com/348325155040996",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.67,
+      "confidence": 0.74,
       "_rev": {
         "city": "新北市",
         "district": "新店區",
@@ -653,7 +692,7 @@
       "website": "https://www.facebook.com/295668593630161",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.91,
+      "confidence": 0.92,
       "_rev": {
         "city": "新北市",
         "district": "新莊區",
@@ -663,32 +702,6 @@
       "rent": "付費",
       "open": "",
       "facilities": "羽球場"
-    },
-    {
-      "id": "ovt-16beeb81e0",
-      "name": "楓育羽球館",
-      "city": "新北市",
-      "district": "新莊區",
-      "address": "新北市新莊區俊英街123巷58號俊英街",
-      "tel": "0222066056",
-      "lat": 25.023855,
-      "lng": 121.437836,
-      "website": "https://www.facebook.com/2014468545545845",
-      "source": "https://overturemaps.org/",
-      "sourceName": "Overture Maps",
-      "confidence": 0.9,
-      "_rev": {
-        "city": "新北市",
-        "district": "新莊區",
-        "road": "莊泰路"
-      },
-      "kind": "private",
-      "rent": "付費",
-      "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "Overture Maps"
-      ]
     },
     {
       "id": "ovt-df890f2d4f",
@@ -702,7 +715,7 @@
       "website": "https://lin.ee/pVoO5DH",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "新北市",
         "district": "新莊區",
@@ -724,8 +737,8 @@
       "district": "新莊區",
       "address": "新北市新莊區五工五路2-1號",
       "tel": "0222981868",
-      "lat": 25.06386,
-      "lng": 121.45575,
+      "lat": 25.063883,
+      "lng": 121.455803,
       "website": "http://www.lienyubc.com/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
@@ -752,7 +765,7 @@
       "website": "http://www.flyer.com.tw/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "新北市",
         "district": "新莊區",
@@ -775,7 +788,7 @@
       "website": "https://www.facebook.com/100567669139355",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.47,
+      "confidence": 0.5,
       "_rev": {
         "city": "新北市",
         "district": "板橋區",
@@ -821,7 +834,7 @@
       "website": "https://www.facebook.com/101549748011808",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.95,
+      "confidence": 0.97,
       "_rev": {
         "city": "新北市",
         "district": "板橋區",
@@ -844,7 +857,7 @@
       "website": "https://www.facebook.com/117582804552277",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.81,
+      "confidence": 0.84,
       "_rev": {
         "city": "新北市",
         "district": "板橋區",
@@ -867,7 +880,7 @@
       "website": "https://maps.app.goo.gl/Yey9bscsPnSEx2kJ7?g_st=com.google.maps.preview.copy",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.6,
+      "confidence": 0.7,
       "_rev": {
         "city": "新北市",
         "district": "板橋區",
@@ -876,10 +889,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "Overture Maps"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-fcd071458f",
@@ -887,13 +897,13 @@
       "city": "新北市",
       "district": "板橋區",
       "address": "新北市板橋區板城路1巷60-5號",
-      "tel": "0905088288",
+      "tel": "0979191993",
       "lat": 25.0035,
       "lng": 121.451866,
       "website": "https://lin.ee/iYMXhpa",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.82,
+      "confidence": 0.83,
       "_rev": {
         "city": "新北市",
         "district": "板橋區",
@@ -905,18 +915,18 @@
       "facilities": "羽球場"
     },
     {
-      "id": "ovt-37f1eff3fd",
+      "id": "ovt-efa4c8a070",
       "name": "重新羽球團",
       "city": "新北市",
       "district": "板橋區",
       "address": "新北市板橋區新海路181號新埔國中",
       "tel": "0939706118",
-      "lat": 25.025757,
-      "lng": 121.459007,
+      "lat": 25.024899,
+      "lng": 121.459656,
       "website": "https://www.facebook.com/1741286096122718",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.7,
+      "confidence": 0.69,
       "_rev": {
         "city": "新北市",
         "district": "板橋區",
@@ -925,10 +935,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "Overture Maps"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-05d552c0a2",
@@ -965,7 +972,7 @@
       "website": "https://www.facebook.com/475289722676930",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "新北市",
         "district": "林口區",
@@ -974,9 +981,32 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
+      "facilities": "羽球場"
+    },
+    {
+      "id": "ovt-d166af1a19",
+      "name": "楓育羽球館",
+      "city": "新北市",
+      "district": "樹林區",
+      "address": "新北市樹林區俊英街219巷45弄219巷1-1號",
+      "tel": "0226886277",
+      "lat": 25.010954,
+      "lng": 121.420609,
+      "website": "https://www.facebook.com/2014468545545845",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.91,
+      "_rev": {
+        "city": "新北市",
+        "district": "樹林區",
+        "road": "俊英街219巷45弄"
+      },
+      "kind": "private",
+      "rent": "付費",
+      "open": "",
       "facilities": "羽球場",
       "alsoIn": [
-        "OpenStreetMap"
+        "Overture Maps"
       ]
     },
     {
@@ -986,12 +1016,12 @@
       "district": "永和區",
       "address": "新北市永和區自由街62號",
       "tel": "0229295280",
-      "lat": 25.005705,
-      "lng": 121.514053,
+      "lat": 25.005676,
+      "lng": 121.513649,
       "website": "https://www.facebook.com/499402793450438",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.84,
+      "confidence": 0.8,
       "_rev": {
         "city": "新北市",
         "district": "永和區",
@@ -1014,7 +1044,7 @@
       "website": "https://www.facebook.com/202711706424161",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.93,
+      "confidence": 0.96,
       "_rev": {
         "city": "新北市",
         "district": "汐止區",
@@ -1060,7 +1090,7 @@
       "website": "https://www.facebook.com/708542925683681",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.61,
+      "confidence": 0.73,
       "_rev": {
         "city": "新北市",
         "district": "泰山區",
@@ -1069,7 +1099,10 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場"
+      "facilities": "羽球場",
+      "alsoIn": [
+        "Overture Maps"
+      ]
     },
     {
       "id": "ovt-7819d59a24",
@@ -1083,7 +1116,7 @@
       "website": "https://www.facebook.com/828113083707527",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.71,
+      "confidence": 0.79,
       "_rev": {
         "city": "新北市",
         "district": "泰山區",
@@ -1149,7 +1182,7 @@
       "tel": "0928890559",
       "lat": 24.944416,
       "lng": 121.351288,
-      "website": "https://www.facebook.com/376276542749713",
+      "website": "https://jingfongsport.win/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
       "confidence": 0.98,
@@ -1175,7 +1208,7 @@
       "website": "https://www.facebook.com/106783607510885",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.5,
+      "confidence": 0.51,
       "_rev": {
         "city": "新北市",
         "district": "鶯歌區",
@@ -1235,7 +1268,7 @@
       "website": "https://www.facebook.com/717773908298989",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.78,
+      "confidence": 0.84,
       "_rev": {
         "city": "新北市",
         "district": "中和區",
@@ -1284,7 +1317,7 @@
       "website": "https://www.facebook.com/1595435754095388",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.73,
+      "confidence": 0.8,
       "_rev": {
         "city": "新北市",
         "district": "新店區",
@@ -1307,7 +1340,7 @@
       "website": "https://www.facebook.com/159988414067125",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.8,
+      "confidence": 0.85,
       "_rev": {
         "city": "新北市",
         "district": "新店區",
@@ -1330,7 +1363,7 @@
       "website": "https://www.facebook.com/110007437094535",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.81,
+      "confidence": 0.82,
       "_rev": {
         "city": "新北市",
         "district": "新莊區",
@@ -1388,12 +1421,12 @@
       "district": "板橋區",
       "address": "新北市板橋區中正路375巷1號",
       "tel": "",
-      "lat": 25.020987,
-      "lng": 121.454216,
+      "lat": 25.020937,
+      "lng": 121.454239,
       "website": "https://www.facebook.com/1417970368321331",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.92,
+      "confidence": 0.94,
       "_rev": {
         "city": "新北市",
         "district": "板橋區",
@@ -1402,10 +1435,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-1b6804c625",
@@ -1419,11 +1449,34 @@
       "website": "https://line.me/R/ti/p/@138tywfp",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.51,
+      "confidence": 0.66,
       "_rev": {
         "city": "新北市",
         "district": "林口區",
         "road": ""
+      },
+      "kind": "private",
+      "rent": "付費",
+      "open": "",
+      "facilities": "羽球場"
+    },
+    {
+      "id": "ovt-23e0a3db79",
+      "name": "羽球角隅",
+      "city": "新北市",
+      "district": "汐止區",
+      "address": "新北市汐止區臺灣新北市汐止區樟樹里樟樹二路43-1號",
+      "tel": "",
+      "lat": 25.06213,
+      "lng": 121.639595,
+      "website": "",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.77,
+      "_rev": {
+        "city": "新北市",
+        "district": "汐止區",
+        "road": "樟樹二路"
       },
       "kind": "private",
       "rent": "付費",
@@ -1502,7 +1555,7 @@
       "website": "https://www.facebook.com/409260702279917",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.88,
+      "confidence": 0.92,
       "_rev": {
         "city": "桃園市",
         "district": "",
@@ -1528,7 +1581,7 @@
       "website": "https://www.facebook.com/100532195681354",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.75,
+      "confidence": 0.85,
       "_rev": {
         "city": "桃園市",
         "district": "",
@@ -1551,7 +1604,7 @@
       "website": "https://lin.ee/BMJXfor",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.77,
+      "confidence": 0.8,
       "_rev": {
         "city": "桃園市",
         "district": "",
@@ -1609,29 +1662,6 @@
       "facilities": "羽球場"
     },
     {
-      "id": "ovt-07da6b60f8",
-      "name": "欣動羽球社(非球館)",
-      "city": "桃園市",
-      "district": "中壢區",
-      "address": "桃園市中壢區榮民路80號",
-      "tel": "0932274182",
-      "lat": 24.968746,
-      "lng": 121.260544,
-      "website": "https://www.facebook.com/107538301791547",
-      "source": "https://overturemaps.org/",
-      "sourceName": "Overture Maps",
-      "confidence": 0.88,
-      "_rev": {
-        "city": "桃園市",
-        "district": "",
-        "road": "榮民路"
-      },
-      "kind": "private",
-      "rent": "付費",
-      "open": "",
-      "facilities": "羽球場"
-    },
-    {
       "id": "ovt-fdc4da908e",
       "name": "羽宙人球館",
       "city": "桃園市",
@@ -1643,7 +1673,7 @@
       "website": "https://lin.ee/yMwh1c3N",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "桃園市",
         "district": "",
@@ -1652,10 +1682,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-9b40c93815",
@@ -1692,11 +1719,34 @@
       "website": "https://www.facebook.com/112143216844303",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.93,
+      "confidence": 0.96,
       "_rev": {
         "city": "桃園市",
         "district": "",
         "road": "重慶街188巷61弄"
+      },
+      "kind": "private",
+      "rent": "付費",
+      "open": "",
+      "facilities": "羽球場"
+    },
+    {
+      "id": "ovt-1c0e7eb6ab",
+      "name": "桃園展躍羽球館",
+      "city": "桃園市",
+      "district": "平鎮",
+      "address": "桃園市平鎮五股楊梅高架道路339巷50號",
+      "tel": "0982823203",
+      "lat": 24.945507,
+      "lng": 121.193993,
+      "website": "https://www.facebook.com/100301488996021",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.48,
+      "_rev": {
+        "city": "桃園市",
+        "district": "",
+        "road": "五股楊梅高架道路"
       },
       "kind": "private",
       "rent": "付費",
@@ -1715,7 +1765,7 @@
       "website": "https://page.line.me/733siaai",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "桃園市",
         "district": "",
@@ -1738,7 +1788,7 @@
       "website": "https://maps.app.goo.gl/ThK8t9oGBH96RyrE7",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "桃園市",
         "district": "",
@@ -1761,11 +1811,34 @@
       "website": "https://www.sportxai.com/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "桃園市",
         "district": "",
         "road": "梅高路二段668巷"
+      },
+      "kind": "private",
+      "rent": "付費",
+      "open": "",
+      "facilities": "羽球場"
+    },
+    {
+      "id": "ovt-574305fe39",
+      "name": "羽峯羽球館",
+      "city": "桃園市",
+      "district": "新屋區",
+      "address": "桃園市新屋區高上路二段201號",
+      "tel": "0960748511",
+      "lat": 24.949211,
+      "lng": 121.141006,
+      "website": "https://lin.ee/I7EFPEF",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.54,
+      "_rev": {
+        "city": "桃園市",
+        "district": "",
+        "road": "高上路二段"
       },
       "kind": "private",
       "rent": "付費",
@@ -1784,7 +1857,7 @@
       "website": "https://www.facebook.com/637357839454225",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.79,
+      "confidence": 0.82,
       "_rev": {
         "city": "桃園市",
         "district": "",
@@ -1807,7 +1880,7 @@
       "website": "https://lin.ee/wotnAfZ",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.72,
+      "confidence": 0.77,
       "_rev": {
         "city": "桃園市",
         "district": "",
@@ -1830,7 +1903,7 @@
       "website": "https://portaly.cc/megasport",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.94,
+      "confidence": 0.96,
       "_rev": {
         "city": "桃園市",
         "district": "",
@@ -1853,7 +1926,7 @@
       "website": "https://ec.bookfastpos.com/9qa537953W/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.93,
+      "confidence": 0.95,
       "_rev": {
         "city": "桃園市",
         "district": "",
@@ -1876,7 +1949,7 @@
       "website": "https://www.instagram.com/325_power?igsh=YnloZDVybjJ4eWVs",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.78,
+      "confidence": 0.81,
       "_rev": {
         "city": "桃園市",
         "district": "",
@@ -1886,11 +1959,33 @@
       "rent": "付費",
       "open": "",
       "facilities": "羽球場",
+      "note": "龍潭區",
       "alsoIn": [
-        "Overture Maps",
         "網路整理"
-      ],
-      "note": "龍潭區"
+      ]
+    },
+    {
+      "id": "ovt-3bfc83f849",
+      "name": "吉林羽球館",
+      "city": "桃園市",
+      "district": "中壢區",
+      "address": "桃園市中壢區吉林路66號",
+      "tel": "",
+      "lat": 24.981539,
+      "lng": 121.236916,
+      "website": "https://www.ytsport.tw/",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.6,
+      "_rev": {
+        "city": "桃園市",
+        "district": "",
+        "road": "吉林路"
+      },
+      "kind": "private",
+      "rent": "付費",
+      "open": "",
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-891aecd60e",
@@ -1904,7 +1999,7 @@
       "website": "https://www.facebook.com/104409042262715",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.6,
+      "confidence": 0.64,
       "_rev": {
         "city": "桃園市",
         "district": "",
@@ -1927,7 +2022,7 @@
       "website": "https://www.facebook.com/135222906548444",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.82,
+      "confidence": 0.78,
       "_rev": {
         "city": "桃園市",
         "district": "",
@@ -1950,7 +2045,7 @@
       "website": "https://www.facebook.com/1670006983286324",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.77,
+      "confidence": 0.78,
       "_rev": {
         "city": "桃園市",
         "district": "",
@@ -1959,10 +2054,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-8f1dbf5d66",
@@ -1976,7 +2068,7 @@
       "website": "https://www.ytsport.tw/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.64,
+      "confidence": 0.72,
       "_rev": {
         "city": "桃園市",
         "district": "",
@@ -2026,14 +2118,14 @@
       "name": "名人堂運動坊",
       "city": "桃園市",
       "district": "龍潭區",
-      "address": "桃園市龍潭區民生路150號",
+      "address": "桃園市龍潭區民生路141巷150號, Taoyüanhsien, Taiwan",
       "tel": "",
-      "lat": 24.843189,
-      "lng": 121.228516,
+      "lat": 24.843187,
+      "lng": 121.228531,
       "website": "https://www.facebook.com/128436683696110",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.81,
+      "confidence": 0.86,
       "_rev": {
         "city": "桃園市",
         "district": "",
@@ -2096,11 +2188,34 @@
       "website": "https://www.facebook.com/111319977185538",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "新竹市",
         "district": "北區",
         "road": "金雅七街"
+      },
+      "kind": "private",
+      "rent": "付費",
+      "open": "",
+      "facilities": "羽球場"
+    },
+    {
+      "id": "ovt-254afad40a",
+      "name": "展躍羽球",
+      "city": "新竹市",
+      "district": "東區",
+      "address": "新竹市東區東竹路27號",
+      "tel": "035736009",
+      "lat": 24.802151,
+      "lng": 120.9869,
+      "website": "http://sophie0514.pixnet.net/blog",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.97,
+      "_rev": {
+        "city": "新竹市",
+        "district": "東區",
+        "road": "東光路"
       },
       "kind": "private",
       "rent": "付費",
@@ -2119,7 +2234,7 @@
       "website": "https://www.facebook.com/349844988529954",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.93,
+      "confidence": 0.96,
       "_rev": {
         "city": "新竹市",
         "district": "東區",
@@ -2142,7 +2257,7 @@
       "website": "https://www.facebook.com/451985138564922",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.91,
+      "confidence": 0.93,
       "_rev": {
         "city": "新竹市",
         "district": "東區",
@@ -2165,7 +2280,7 @@
       "website": "https://www.facebook.com/229845727442858",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.93,
+      "confidence": 0.95,
       "_rev": {
         "city": "新竹市",
         "district": "東區",
@@ -2183,12 +2298,12 @@
       "district": "香山區",
       "address": "新竹市香山區中華路四段226巷59號",
       "tel": "035388916",
-      "lat": 24.797192,
-      "lng": 120.948105,
+      "lat": 24.79714,
+      "lng": 120.948151,
       "website": "https://www.facebook.com/626369033901758",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.6,
+      "confidence": 0.54,
       "_rev": {
         "city": "新竹市",
         "district": "香山區",
@@ -2260,34 +2375,11 @@
       "website": "http://www.facebook.com/%E5%9B%9B%E5%AD%A3%E7%BE%BD%E7%90%83%E9%A4%A8-113350563547955",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.99,
+      "confidence": 1.0,
       "_rev": {
         "city": "新竹縣",
         "district": "湖口鄉",
         "road": "三元路二段62巷32弄"
-      },
-      "kind": "private",
-      "rent": "付費",
-      "open": "",
-      "facilities": "羽球場"
-    },
-    {
-      "id": "ovt-ba0057de81",
-      "name": "振翔羽球館",
-      "city": "新竹縣",
-      "district": "湖口鄉",
-      "address": "新竹縣湖口鄉八德路一段200巷234號",
-      "tel": "0928101771",
-      "lat": 24.881561,
-      "lng": 121.03051,
-      "website": "https://line.me/ti/g2/ab_4zgS_7ShUY6kbqYSQqL8NEgVYprvY_Cxj0w?utm_source=invitation&utm_medium=link_copy&utm_campaign=default",
-      "source": "https://overturemaps.org/",
-      "sourceName": "Overture Maps",
-      "confidence": 0.83,
-      "_rev": {
-        "city": "新竹縣",
-        "district": "湖口鄉",
-        "road": "八德路一段200巷"
       },
       "kind": "private",
       "rent": "付費",
@@ -2306,7 +2398,7 @@
       "website": "https://www.facebook.com/876623048869356",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.57,
+      "confidence": 0.74,
       "_rev": {
         "city": "新竹縣",
         "district": "竹北市",
@@ -2329,7 +2421,7 @@
       "website": "https://www.facebook.com/100602405404140",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.71,
+      "confidence": 0.79,
       "_rev": {
         "city": "新竹縣",
         "district": "竹北市",
@@ -2352,7 +2444,7 @@
       "website": "https://www.facebook.com/213205535361836",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.95,
+      "confidence": 0.97,
       "_rev": {
         "city": "新竹縣",
         "district": "竹北市",
@@ -2375,7 +2467,7 @@
       "website": "https://peijiebadminton.cyberbiz.co/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.94,
+      "confidence": 0.99,
       "_rev": {
         "city": "新竹縣",
         "district": "竹北市",
@@ -2398,7 +2490,7 @@
       "website": "https://lin.ee/pOPli64",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.93,
+      "confidence": 0.94,
       "_rev": {
         "city": "苗栗縣",
         "district": "",
@@ -2467,7 +2559,7 @@
       "website": "https://www.facebook.com/1083205958204255",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.74,
+      "confidence": 0.79,
       "_rev": {
         "city": "苗栗縣",
         "district": "",
@@ -2490,7 +2582,7 @@
       "website": "https://www.facebook.com/164953773567987",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.94,
+      "confidence": 0.96,
       "_rev": {
         "city": "苗栗縣",
         "district": "",
@@ -2498,25 +2590,22 @@
       },
       "kind": "private",
       "rent": "付費",
-      "open": "Mo-Su 08:00-22:00",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "open": "",
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-f11af115ab",
       "name": "成功科技羽球館",
       "city": "苗栗縣",
       "district": "頭份市",
-      "address": "苗栗縣頭份市大仁街22號",
+      "address": "苗栗縣頭份市大園街22號",
       "tel": "0966440599",
-      "lat": 24.695084,
-      "lng": 120.903542,
+      "lat": 24.695082,
+      "lng": 120.903557,
       "website": "https://vip.hengfu-i.com/index.php?dr_idno=00214533",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.79,
+      "confidence": 0.75,
       "_rev": {
         "city": "苗栗縣",
         "district": "",
@@ -2562,7 +2651,7 @@
       "website": "https://www.facebook.com/131274263672031",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.86,
+      "confidence": 0.89,
       "_rev": {
         "city": "臺中市",
         "district": "北屯區",
@@ -2608,7 +2697,7 @@
       "website": "http://donyuan-sport.com",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.94,
+      "confidence": 0.96,
       "_rev": {
         "city": "臺中市",
         "district": "北屯區",
@@ -2631,7 +2720,7 @@
       "website": "http://www.metropolitan888.com/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "臺中市",
         "district": "北屯區",
@@ -2654,7 +2743,7 @@
       "website": "https://maps.app.goo.gl/Gr72ByXsv6Umzko79?g_st=ic",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.69,
+      "confidence": 0.78,
       "_rev": {
         "city": "臺中市",
         "district": "北屯區",
@@ -2700,7 +2789,7 @@
       "website": "https://www.facebook.com/217181958448789",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "臺中市",
         "district": "北屯區",
@@ -2723,7 +2812,7 @@
       "website": "https://www.facebook.com/113649585378766",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.89,
+      "confidence": 0.91,
       "_rev": {
         "city": "臺中市",
         "district": "南區",
@@ -2755,10 +2844,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-873dc75bb5",
@@ -2772,7 +2858,7 @@
       "website": "https://www.facebook.com/119520383994262",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "臺中市",
         "district": "南區",
@@ -2795,7 +2881,7 @@
       "website": "https://linktr.ee/chuanyu_sport",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "臺中市",
         "district": "南屯區",
@@ -2807,22 +2893,22 @@
       "facilities": "羽球場"
     },
     {
-      "id": "ovt-13600fb548",
-      "name": "大都會羽球館永春館",
+      "id": "ovt-1a3f984a84",
+      "name": "大都會永春館",
       "city": "臺中市",
       "district": "南屯區",
-      "address": "臺中市南屯區永春東七路681-3號",
-      "tel": "0423808482",
-      "lat": 24.143599,
-      "lng": 120.633904,
-      "website": "https://www.facebook.com/155240037877105",
+      "address": "臺中市南屯區文心南五路三段392巷31號",
+      "tel": "0423823353",
+      "lat": 24.149046,
+      "lng": 120.631744,
+      "website": "http://www.metropolitan888.com/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.71,
+      "confidence": 0.99,
       "_rev": {
         "city": "臺中市",
         "district": "南屯區",
-        "road": "益昌五街"
+        "road": "文心南五路三段392巷"
       },
       "kind": "private",
       "rent": "付費",
@@ -2844,7 +2930,7 @@
       "website": "https://www.facebook.com/114325535314801",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.78,
+      "confidence": 0.72,
       "_rev": {
         "city": "臺中市",
         "district": "南屯區",
@@ -2857,17 +2943,17 @@
     },
     {
       "id": "ovt-d785d6139f",
-      "name": "群岳羽球概念館",
+      "name": "群岳體育用品(運動休閒概念館)",
       "city": "臺中市",
       "district": "南屯區",
       "address": "臺中市南屯區永春東七路968-1號",
       "tel": "0422511845",
-      "lat": 24.15167,
-      "lng": 120.633575,
+      "lat": 24.151737,
+      "lng": 120.633644,
       "website": "http://www.cysports.com.tw/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "臺中市",
         "district": "南屯區",
@@ -2890,7 +2976,7 @@
       "website": "https://www.facebook.com/302133323286229",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.49,
+      "confidence": 0.48,
       "_rev": {
         "city": "臺中市",
         "district": "南屯區",
@@ -2913,7 +2999,7 @@
       "website": "http://www.guichung.com.tw/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "臺中市",
         "district": "南屯區",
@@ -2982,7 +3068,7 @@
       "website": "https://www.facebook.com/628007507632009",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "臺中市",
         "district": "大甲區",
@@ -3005,7 +3091,7 @@
       "website": "https://www.facebook.com/199904096704225",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.49,
+      "confidence": 0.51,
       "_rev": {
         "city": "臺中市",
         "district": "大里區",
@@ -3051,7 +3137,7 @@
       "website": "https://www.facebook.com/1074716765723987",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.71,
+      "confidence": 0.76,
       "_rev": {
         "city": "臺中市",
         "district": "大里區",
@@ -3097,7 +3183,7 @@
       "website": "https://www.facebook.com/1008032879052510",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.76,
+      "confidence": 0.77,
       "_rev": {
         "city": "臺中市",
         "district": "大里區",
@@ -3120,7 +3206,7 @@
       "website": "https://www.facebook.com/186862968018320",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.95,
+      "confidence": 0.96,
       "_rev": {
         "city": "臺中市",
         "district": "大里區",
@@ -3143,7 +3229,7 @@
       "website": "https://www.facebook.com/112385418394735",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.9,
+      "confidence": 0.91,
       "_rev": {
         "city": "臺中市",
         "district": "大雅區",
@@ -3166,7 +3252,7 @@
       "website": "https://line.me/R/ti/p/%40tnn9211e",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.98,
       "_rev": {
         "city": "臺中市",
         "district": "大雅區",
@@ -3229,7 +3315,7 @@
       "website": "https://www.facebook.com/626345187391157",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.95,
+      "confidence": 0.97,
       "_rev": {
         "city": "臺中市",
         "district": "太平區",
@@ -3247,12 +3333,12 @@
       "district": "太平區",
       "address": "臺中市太平區中山路二段541巷9號",
       "tel": "0423921869",
-      "lat": 24.147642,
-      "lng": 120.724312,
+      "lat": 24.147308,
+      "lng": 120.724213,
       "website": "https://www.facebook.com/138542806213423",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.92,
+      "confidence": 0.95,
       "_rev": {
         "city": "臺中市",
         "district": "太平區",
@@ -3275,7 +3361,7 @@
       "website": "https://www.facebook.com/210043382195210",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.7,
+      "confidence": 0.77,
       "_rev": {
         "city": "臺中市",
         "district": "太平區",
@@ -3298,7 +3384,7 @@
       "website": "https://lin.ee/pZSrwGM",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "臺中市",
         "district": "太平區",
@@ -3321,7 +3407,7 @@
       "website": "https://www.facebook.com/159100390810962",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "臺中市",
         "district": "太平區",
@@ -3367,7 +3453,7 @@
       "website": "https://www.facebook.com/704772669559699",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.98,
       "_rev": {
         "city": "臺中市",
         "district": "梧棲區",
@@ -3413,7 +3499,7 @@
       "website": "https://www.facebook.com/125417207325942",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.9,
+      "confidence": 0.93,
       "_rev": {
         "city": "臺中市",
         "district": "清水區",
@@ -3436,7 +3522,7 @@
       "website": "https://www.facebook.com/112997946903565",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "臺中市",
         "district": "潭子區",
@@ -3482,7 +3568,7 @@
       "website": "https://www.facebook.com/824977251176299",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "臺中市",
         "district": "烏日區",
@@ -3505,7 +3591,7 @@
       "website": "https://www.facebook.com/103656732487246",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.56,
+      "confidence": 0.59,
       "_rev": {
         "city": "臺中市",
         "district": "神岡區",
@@ -3537,10 +3623,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-a168cb1b94",
@@ -3554,7 +3637,7 @@
       "website": "https://vip.hengfu-i.com/index.php?dr_idno=95412713",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.66,
+      "confidence": 0.75,
       "_rev": {
         "city": "臺中市",
         "district": "神岡區",
@@ -3597,10 +3680,10 @@
       "tel": "0423760092",
       "lat": 24.144308,
       "lng": 120.659348,
-      "website": "http://www.mrcoach.com.tw/Store_Info_Detail.asp?ID=8BA9558BC2008A864B06443E4B0876D2&UType=Search&Item2=&Addr2=402%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%8D%80%E5%8D%97%E8%B7%AF178%E8%99%9F",
+      "website": "https://www.facebook.com/193807370641288",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "臺中市",
         "district": "西區",
@@ -3623,7 +3706,7 @@
       "website": "https://www.facebook.com/100177851627378",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.83,
+      "confidence": 0.86,
       "_rev": {
         "city": "臺中市",
         "district": "西區",
@@ -3641,12 +3724,12 @@
       "district": "西屯區",
       "address": "臺中市西屯區朝富路213號",
       "tel": "0423818858",
-      "lat": 24.162369,
-      "lng": 120.635826,
+      "lat": 24.162338,
+      "lng": 120.635727,
       "website": "https://court.napaofficial.com/#/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.66,
+      "confidence": 0.68,
       "_rev": {
         "city": "臺中市",
         "district": "西屯區",
@@ -3669,7 +3752,7 @@
       "website": "https://www.facebook.com/145737005597370",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "臺中市",
         "district": "西屯區",
@@ -3701,11 +3784,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap",
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-649da19360",
@@ -3719,7 +3798,7 @@
       "website": "http://www.metropolitan888.com/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.7,
+      "confidence": 0.63,
       "_rev": {
         "city": "臺中市",
         "district": "西屯區",
@@ -3750,11 +3829,8 @@
       },
       "kind": "private",
       "rent": "付費",
-      "open": "Mo-Sa 08:00-23:00; Su 07:00-23:00",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "open": "",
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-70691bfac5",
@@ -3768,7 +3844,7 @@
       "website": "https://www.facebook.com/465086930028806",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.86,
+      "confidence": 0.88,
       "_rev": {
         "city": "臺中市",
         "district": "西屯區",
@@ -3777,10 +3853,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-b799c51c4c",
@@ -3817,7 +3890,7 @@
       "website": "https://www.facebook.com/189959471039177",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "臺中市",
         "district": "豐原區",
@@ -3863,7 +3936,7 @@
       "website": "https://www.facebook.com/120153374736029",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.78,
+      "confidence": 0.86,
       "_rev": {
         "city": "臺中市",
         "district": "南屯區",
@@ -3886,7 +3959,7 @@
       "website": "https://www.facebook.com/971415639398563",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.7,
+      "confidence": 0.72,
       "_rev": {
         "city": "臺中市",
         "district": "大里區",
@@ -3912,7 +3985,7 @@
       "website": "https://www.facebook.com/105112521553293",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.75,
+      "confidence": 0.83,
       "_rev": {
         "city": "臺中市",
         "district": "東勢區",
@@ -3935,7 +4008,7 @@
       "website": "https://www.facebook.com/515580141643050",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.76,
+      "confidence": 0.82,
       "_rev": {
         "city": "臺中市",
         "district": "東區",
@@ -3958,7 +4031,7 @@
       "website": "https://www.facebook.com/767195876469817",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.77,
+      "confidence": 0.84,
       "_rev": {
         "city": "臺中市",
         "district": "豐原區",
@@ -3981,7 +4054,7 @@
       "website": "https://www.instagram.com/flyer.tw?stkn=eHo0ZmFhNWRzMXN4&utm_source=qr",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.54,
+      "confidence": 0.67,
       "_rev": {
         "city": "臺中市",
         "district": "霧峰區",
@@ -4004,7 +4077,7 @@
       "website": "https://lin.ee/EIYfHvR",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.63,
+      "confidence": 0.72,
       "_rev": {
         "city": "臺中市",
         "district": "龍井區",
@@ -4084,7 +4157,7 @@
       "website": "https://www.facebook.com/102933984674354",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.77,
+      "confidence": 0.78,
       "_rev": {
         "city": "彰化縣",
         "district": "",
@@ -4107,7 +4180,7 @@
       "website": "https://www.facebook.com/222534064273527",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.92,
+      "confidence": 0.94,
       "_rev": {
         "city": "彰化縣",
         "district": "",
@@ -4130,7 +4203,7 @@
       "website": "https://i-play.sbs/weekend",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "彰化縣",
         "district": "",
@@ -4153,7 +4226,7 @@
       "website": "https://lin.ee/LxHPx2f",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.73,
+      "confidence": 0.81,
       "_rev": {
         "city": "彰化縣",
         "district": "",
@@ -4199,7 +4272,7 @@
       "website": "https://www.facebook.com/104915889349107",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.93,
+      "confidence": 0.9,
       "_rev": {
         "city": "彰化縣",
         "district": "",
@@ -4222,7 +4295,7 @@
       "website": "https://guen.ainfolink.net/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.95,
+      "confidence": 0.96,
       "_rev": {
         "city": "彰化縣",
         "district": "",
@@ -4245,7 +4318,7 @@
       "website": "https://www.facebook.com/190397758028765",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "彰化縣",
         "district": "",
@@ -4268,7 +4341,7 @@
       "website": "https://www.google.com/maps/place/%E7%BF%94%E6%88%B0%E7%BE%BD%E7%90%83%E9%A4%A8/@24.0748383,120.5152369,17z/data=!3m1!4b1!4m6!3m5!1s0x346947910c128b4b:0x8e832323d1201b06!8m2!3d24.0748383!4d120.5178118!16s%2Fg%2F11v15x6yc6?authuser=0&entry=ttu",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "彰化縣",
         "district": "",
@@ -4291,7 +4364,7 @@
       "website": "https://www.facebook.com/475994652573804",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.87,
+      "confidence": 0.86,
       "_rev": {
         "city": "彰化縣",
         "district": "",
@@ -4314,7 +4387,7 @@
       "website": "https://www.facebook.com/891283917411964",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.69,
+      "confidence": 0.7,
       "_rev": {
         "city": "彰化縣",
         "district": "",
@@ -4337,7 +4410,7 @@
       "website": "https://www.facebook.com/969590559561408",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.74,
+      "confidence": 0.8,
       "_rev": {
         "city": "彰化縣",
         "district": "",
@@ -4360,7 +4433,7 @@
       "website": "https://vip.hengfu-i.com/index.php?dr_idno=60379713",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.72,
+      "confidence": 0.79,
       "_rev": {
         "city": "彰化縣",
         "district": "",
@@ -4378,12 +4451,12 @@
       "district": "員林市",
       "address": "彰化縣員林市浮圳路一段198巷12號",
       "tel": "",
-      "lat": 23.970266,
+      "lat": 23.970259,
       "lng": 120.594727,
       "website": "https://www.facebook.com/112063516961811",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "彰化縣",
         "district": "",
@@ -4452,7 +4525,7 @@
       "website": "https://www.facebook.com/192312637493638",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.79,
+      "confidence": 0.8,
       "_rev": {
         "city": "南投縣",
         "district": "",
@@ -4475,7 +4548,7 @@
       "website": "https://shopee.tw/kaihsin2010?smtt=0.6735290-1658655463.9",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "南投縣",
         "district": "",
@@ -4521,7 +4594,7 @@
       "website": "https://www.facebook.com/202205473706748",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "南投縣",
         "district": "",
@@ -4544,7 +4617,7 @@
       "website": "https://lin.ee/UL1F2Fq",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.68,
+      "confidence": 0.77,
       "_rev": {
         "city": "南投縣",
         "district": "",
@@ -4590,29 +4663,6 @@
       "sourceName": "OpenStreetMap"
     },
     {
-      "id": "ovt-b46fc36bc6",
-      "name": "環電羽球場（限員工使用）",
-      "city": "南投縣",
-      "district": "草屯鎮",
-      "address": "南投縣草屯鎮太平路一段285巷",
-      "tel": "",
-      "lat": 23.963064,
-      "lng": 120.677933,
-      "website": "https://www.facebook.com/1567636746840820",
-      "source": "https://overturemaps.org/",
-      "sourceName": "Overture Maps",
-      "confidence": 0.48,
-      "_rev": {
-        "city": "南投縣",
-        "district": "",
-        "road": "太平路一段285巷"
-      },
-      "kind": "private",
-      "rent": "付費",
-      "open": "",
-      "facilities": "羽球場"
-    },
-    {
       "id": "ovt-f2c1755151",
       "name": "宏興羽球場",
       "city": "南投縣",
@@ -4624,7 +4674,7 @@
       "website": "https://www.facebook.com/233692256662256",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.94,
+      "confidence": 0.96,
       "_rev": {
         "city": "南投縣",
         "district": "",
@@ -4647,7 +4697,7 @@
       "website": "https://one.onegame.tw/#/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.92,
+      "confidence": 0.94,
       "_rev": {
         "city": "雲林縣",
         "district": "",
@@ -4693,7 +4743,7 @@
       "website": "http://tw.myblog.yahoo.com/jw!3TxlxmmeGRkbK7dy0CL_/article?mid=27",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.95,
+      "confidence": 0.96,
       "_rev": {
         "city": "嘉義市",
         "district": "東區",
@@ -4702,10 +4752,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-c04d3f108b",
@@ -4742,7 +4789,7 @@
       "website": "https://www.facebook.com/1546323809005789",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "嘉義市",
         "district": "西區",
@@ -4788,7 +4835,7 @@
       "website": "https://www.facebook.com/101312268628142",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.99,
+      "confidence": 1.0,
       "_rev": {
         "city": "嘉義市",
         "district": "西區",
@@ -4834,7 +4881,7 @@
       "website": "https://lin.ee/1QKIBaA",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.75,
+      "confidence": 0.95,
       "_rev": {
         "city": "嘉義縣",
         "district": "",
@@ -4874,7 +4921,7 @@
       "website": "https://www.facebook.com/635807529616331",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.7,
+      "confidence": 0.76,
       "_rev": {
         "city": "臺南市",
         "district": "中西區",
@@ -4897,7 +4944,7 @@
       "website": "https://targetsports.cyberbiz.co/pages/%E5%AF%A6%E9%AB%94%E9%96%80%E5%B8%82",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -4906,10 +4953,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-a58ff14397",
@@ -4955,10 +4999,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-82e464623d",
@@ -4972,7 +5013,7 @@
       "website": "https://www.facebook.com/770862172785613",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.79,
+      "confidence": 0.85,
       "_rev": {
         "city": "臺南市",
         "district": "南區",
@@ -4995,7 +5036,7 @@
       "website": "https://www.facebook.com/106043654106945",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -5018,7 +5059,7 @@
       "website": "https://www.facebook.com/103772297722422",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -5041,7 +5082,7 @@
       "website": "https://court.allright-tech.com/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.73,
+      "confidence": 0.79,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -5064,7 +5105,7 @@
       "website": "https://www.facebook.com/1273753152742112",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -5087,7 +5128,7 @@
       "website": "https://lin.ee/Qf0OjNd",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.92,
+      "confidence": 0.96,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -5165,10 +5206,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-7edbb433ac",
@@ -5194,14 +5232,14 @@
       "facilities": "羽球場"
     },
     {
-      "id": "ovt-a80abd305a",
+      "id": "ovt-aa1c0330b1",
       "name": "新力羽球新市館",
       "city": "臺南市",
       "district": "新市",
       "address": "臺南市新市復興路32號",
       "tel": "065893027",
-      "lat": 23.089561,
-      "lng": 120.293564,
+      "lat": 23.080551,
+      "lng": 120.295815,
       "website": "https://www.facebook.com/104877912509738",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
@@ -5209,15 +5247,12 @@
       "_rev": {
         "city": "臺南市",
         "district": "",
-        "road": "復興路347巷"
+        "road": "復興路6巷19弄"
       },
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "Overture Maps"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-bfb7d74c56",
@@ -5231,7 +5266,7 @@
       "website": "https://badminton.yuchung.com.tw/index.php",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.7,
+      "confidence": 0.73,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -5294,7 +5329,7 @@
       "website": "https://www.facebook.com/203402846342193",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.95,
+      "confidence": 0.96,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -5303,10 +5338,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-7f704e78d2",
@@ -5320,7 +5352,7 @@
       "website": "https://changlong.tw/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -5343,7 +5375,7 @@
       "website": "https://line.me/ti/p/NRJmQhCaAv",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.93,
+      "confidence": 0.95,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -5389,7 +5421,7 @@
       "website": "https://www.facebook.com/282826921584450",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.92,
+      "confidence": 0.93,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -5412,7 +5444,7 @@
       "website": "https://www.facebook.com/656552947536604",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.7,
+      "confidence": 0.76,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -5428,14 +5460,14 @@
       "name": "太子羽球訓練中心",
       "city": "臺南市",
       "district": "永康區",
-      "address": "臺南市永康區太子路8巷17-1號",
+      "address": "臺南市永康區仁德區太子路28巷17號",
       "tel": "062715170",
-      "lat": 22.992533,
-      "lng": 120.272484,
+      "lat": 22.992527,
+      "lng": 120.272499,
       "website": "https://www.facebook.com/630796857556020",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -5444,10 +5476,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-439e82cbcc",
@@ -5461,7 +5490,7 @@
       "website": "https://badminton.yuchung.com.tw/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -5484,7 +5513,7 @@
       "website": "https://www.facebook.com/114532384894034",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.91,
+      "confidence": 0.92,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -5507,7 +5536,7 @@
       "website": "https://eaglerising.allright-tech.com/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.71,
+      "confidence": 0.78,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -5530,7 +5559,7 @@
       "website": "http://www.mamimicyu.url.tw/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -5539,10 +5568,53 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
+    },
+    {
+      "id": "ovt-0c8d89a2b8",
+      "name": "仙草里羽球館 | Sian-chháu Badminton Court",
+      "city": "臺南市",
+      "district": "中西區",
+      "address": "臺南市中西區府緯街4巷6號",
+      "tel": "",
+      "lat": 22.984488,
+      "lng": 120.199524,
+      "website": "",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.77,
+      "_rev": {
+        "city": "臺南市",
+        "district": "中西區",
+        "road": "府緯街4巷"
+      },
+      "kind": "private",
+      "rent": "付費",
+      "open": "",
+      "facilities": "羽球場"
+    },
+    {
+      "id": "ovt-3d08c429ec",
+      "name": "羽球場",
+      "city": "臺南市",
+      "district": "中西區",
+      "address": "臺南市中西區中華西路二段28巷",
+      "tel": "",
+      "lat": 22.989927,
+      "lng": 120.187614,
+      "website": "",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.77,
+      "_rev": {
+        "city": "臺南市",
+        "district": "中西區",
+        "road": "中華西路二段28巷"
+      },
+      "kind": "private",
+      "rent": "付費",
+      "open": "",
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-37b3b2ec3b",
@@ -5556,7 +5628,7 @@
       "website": "https://www.facebook.com/790252014164081",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.69,
+      "confidence": 0.75,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -5579,7 +5651,7 @@
       "website": "https://www.facebook.com/104026514825568",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.79,
+      "confidence": 0.82,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -5602,11 +5674,34 @@
       "website": "https://www.facebook.com/101611064813377",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.93,
+      "confidence": 0.92,
       "_rev": {
         "city": "臺南市",
         "district": "",
         "road": "大灣路942巷371弄"
+      },
+      "kind": "private",
+      "rent": "付費",
+      "open": "",
+      "facilities": "羽球場"
+    },
+    {
+      "id": "ovt-117e3fdf55",
+      "name": "鹿角Antler-匹克球、羽球、室內高爾夫",
+      "city": "臺南市",
+      "district": "永康區",
+      "address": "臺南市永康區尚頂路68號",
+      "tel": "",
+      "lat": 23.027601,
+      "lng": 120.230827,
+      "website": "https://www.facebook.com/1016397614898597",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.49,
+      "_rev": {
+        "city": "臺南市",
+        "district": "",
+        "road": "尚頂路"
       },
       "kind": "private",
       "rent": "付費",
@@ -5634,7 +5729,10 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場"
+      "facilities": "羽球場",
+      "alsoIn": [
+        "Overture Maps"
+      ]
     },
     {
       "id": "ovt-ce639cf2f9",
@@ -5648,7 +5746,7 @@
       "website": "https://www.facebook.com/101881184961457",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.89,
+      "confidence": 0.93,
       "_rev": {
         "city": "高雄市",
         "district": "三民區",
@@ -5694,7 +5792,7 @@
       "website": "https://www.facebook.com/791892414016947",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.71,
+      "confidence": 0.72,
       "_rev": {
         "city": "高雄市",
         "district": "三民區",
@@ -5740,7 +5838,7 @@
       "website": "https://www.facebook.com/176321029109084",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "高雄市",
         "district": "三民區",
@@ -5749,10 +5847,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-1a08077f61",
@@ -5789,7 +5884,7 @@
       "website": "https://www.facebook.com/277861078750051",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.91,
+      "confidence": 0.93,
       "_rev": {
         "city": "高雄市",
         "district": "仁武區",
@@ -5801,41 +5896,18 @@
       "facilities": "羽球場"
     },
     {
-      "id": "ovt-1615e84662",
-      "name": "南區羽球會館 仁武館24h",
-      "city": "高雄市",
-      "district": "仁武區",
-      "address": "高雄市仁武區成功路139-3號",
-      "tel": "0963773589",
-      "lat": 22.676506,
-      "lng": 120.361115,
-      "website": "https://www.facebook.com/105078782465012",
-      "source": "https://overturemaps.org/",
-      "sourceName": "Overture Maps",
-      "confidence": 0.91,
-      "_rev": {
-        "city": "高雄市",
-        "district": "仁武區",
-        "road": "成功路"
-      },
-      "kind": "private",
-      "rent": "付費",
-      "open": "24 小時",
-      "facilities": "羽球場"
-    },
-    {
       "id": "ovt-73ec7c8e31",
       "name": "德蔻換鞋羽球館",
       "city": "高雄市",
       "district": "仁武區",
-      "address": "高雄市仁武區京吉二路161號",
+      "address": "高雄市仁武區京吉二路165號",
       "tel": "073462618",
-      "lat": 22.682648,
-      "lng": 120.341209,
+      "lat": 22.682655,
+      "lng": 120.340889,
       "website": "https://lin.ee/jQjVNsG",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.81,
+      "confidence": 0.82,
       "_rev": {
         "city": "高雄市",
         "district": "仁武區",
@@ -5858,7 +5930,7 @@
       "website": "http://class.ruten.com.tw/user/index00.php?s=sonyssports",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "高雄市",
         "district": "仁武區",
@@ -5866,11 +5938,8 @@
       },
       "kind": "private",
       "rent": "付費",
-      "open": "24/7",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "open": "",
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-367ce31980",
@@ -5884,7 +5953,7 @@
       "website": "https://www.facebook.com/111235714766429",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "高雄市",
         "district": "仁武區",
@@ -5907,7 +5976,7 @@
       "website": "https://www.facebook.com/106656295495336",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.95,
+      "confidence": 0.97,
       "_rev": {
         "city": "高雄市",
         "district": "仁武區",
@@ -5930,7 +5999,7 @@
       "website": "https://www.facebook.com/111213418003369",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.91,
+      "confidence": 0.96,
       "_rev": {
         "city": "高雄市",
         "district": "前鎮區",
@@ -5953,7 +6022,7 @@
       "website": "https://www.facebook.com/108037771426595",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "高雄市",
         "district": "大寮區",
@@ -5976,7 +6045,7 @@
       "website": "https://reurl.cc/oVKn4v",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.94,
+      "confidence": 0.95,
       "_rev": {
         "city": "高雄市",
         "district": "大寮區",
@@ -5999,7 +6068,7 @@
       "website": "https://lin.ee/rB36vrp",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.64,
+      "confidence": 0.74,
       "_rev": {
         "city": "高雄市",
         "district": "大寮區",
@@ -6022,7 +6091,7 @@
       "website": "https://www.facebook.com/574658452397785",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.75,
+      "confidence": 0.79,
       "_rev": {
         "city": "高雄市",
         "district": "大寮區",
@@ -6045,7 +6114,7 @@
       "website": "https://www.facebook.com/1113820788476290",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.71,
+      "confidence": 0.72,
       "_rev": {
         "city": "高雄市",
         "district": "大寮區",
@@ -6114,11 +6183,34 @@
       "website": "https://www.facebook.com/speed.sweat",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "高雄市",
         "district": "大社區",
         "road": "和平路一段"
+      },
+      "kind": "private",
+      "rent": "付費",
+      "open": "",
+      "facilities": "羽球場"
+    },
+    {
+      "id": "ovt-37096a2742",
+      "name": "亞柏會舘",
+      "city": "高雄市",
+      "district": "小港區",
+      "address": "高雄市小港區",
+      "tel": "078027698",
+      "lat": 22.565088,
+      "lng": 120.360657,
+      "website": "http://aph.apli.com.tw/",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.96,
+      "_rev": {
+        "city": "高雄市",
+        "district": "小港區",
+        "road": ""
       },
       "kind": "private",
       "rent": "付費",
@@ -6131,13 +6223,13 @@
       "city": "高雄市",
       "district": "小港區",
       "address": "高雄市小港區高鳳路24-52號",
-      "tel": "0979015290",
+      "tel": "073908957",
       "lat": 22.575352,
       "lng": 120.370972,
       "website": "https://www.facebook.com/854356821097884",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.7,
+      "confidence": 0.77,
       "_rev": {
         "city": "高雄市",
         "district": "小港區",
@@ -6160,7 +6252,7 @@
       "website": "https://www.instagram.com/sony_badminton_gangshan/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.81,
+      "confidence": 0.82,
       "_rev": {
         "city": "高雄市",
         "district": "岡山區",
@@ -6183,7 +6275,7 @@
       "website": "https://www.facebook.com/227676883757453",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.93,
+      "confidence": 0.94,
       "_rev": {
         "city": "高雄市",
         "district": "岡山區",
@@ -6201,12 +6293,12 @@
       "district": "左營區",
       "address": "高雄市左營區左營大路918巷5號",
       "tel": "075859969",
-      "lat": 22.696307,
+      "lat": 22.696418,
       "lng": 120.30172,
       "website": "https://www.facebook.com/wumo5859969",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.92,
+      "confidence": 0.94,
       "_rev": {
         "city": "高雄市",
         "district": "左營區",
@@ -6229,7 +6321,7 @@
       "website": "https://www.facebook.com/293238708279457",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "高雄市",
         "district": "左營區",
@@ -6252,7 +6344,7 @@
       "website": "https://www.facebook.com/641371625735449",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.72,
+      "confidence": 0.74,
       "_rev": {
         "city": "高雄市",
         "district": "左營區",
@@ -6275,7 +6367,7 @@
       "website": "https://www.facebook.com/507223869148988",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.55,
+      "confidence": 0.72,
       "_rev": {
         "city": "高雄市",
         "district": "左營區",
@@ -6321,7 +6413,7 @@
       "website": "https://reurl.cc/Xk9xjj",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "高雄市",
         "district": "左營區",
@@ -6344,7 +6436,7 @@
       "website": "https://www.facebook.com/HongJuBadminton",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.81,
+      "confidence": 0.83,
       "_rev": {
         "city": "高雄市",
         "district": "梓官區",
@@ -6367,7 +6459,7 @@
       "website": "https://www.facebook.com/545966389070002",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "高雄市",
         "district": "楠梓區",
@@ -6390,7 +6482,7 @@
       "website": "https://www.facebook.com/391932657340393",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.89,
+      "confidence": 0.92,
       "_rev": {
         "city": "高雄市",
         "district": "楠梓區",
@@ -6399,10 +6491,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-a000f99e45",
@@ -6416,7 +6505,7 @@
       "website": "https://www.facebook.com/profile.php?id=61563434460278",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.95,
+      "confidence": 0.97,
       "_rev": {
         "city": "高雄市",
         "district": "橋頭區",
@@ -6439,7 +6528,7 @@
       "website": "https://www.threads.com/@taranis_0?invite=0",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "高雄市",
         "district": "湖內區",
@@ -6462,7 +6551,7 @@
       "website": "https://www.facebook.com/1035319033299352",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.72,
+      "confidence": 0.71,
       "_rev": {
         "city": "高雄市",
         "district": "湖內區",
@@ -6485,7 +6574,7 @@
       "website": "http://www.guenshuei.com.tw/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "高雄市",
         "district": "燕巢區",
@@ -6508,7 +6597,7 @@
       "website": "https://www.facebook.com/profile.php?id=100089027139170&mibextid=ZbWKwL",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "高雄市",
         "district": "美濃區",
@@ -6554,7 +6643,7 @@
       "website": "https://www.facebook.com/241541926193468",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "高雄市",
         "district": "鳥松區",
@@ -6580,7 +6669,7 @@
       "website": "https://www.facebook.com/1171471252705346",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.67,
+      "confidence": 0.74,
       "_rev": {
         "city": "高雄市",
         "district": "鳥松區",
@@ -6626,7 +6715,7 @@
       "website": "https://www.facebook.com/108200957373393",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "高雄市",
         "district": "鳥松區",
@@ -6635,10 +6724,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-63b6d1db60",
@@ -6652,7 +6738,7 @@
       "website": "https://www.facebook.com/104794719088682",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "高雄市",
         "district": "鳳山區",
@@ -6675,7 +6761,7 @@
       "website": "https://www.facebook.com/101000369686311",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.95,
+      "confidence": 0.96,
       "_rev": {
         "city": "高雄市",
         "district": "鳳山區",
@@ -6721,7 +6807,7 @@
       "website": "https://portaly.cc/Yuni777",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.71,
+      "confidence": 0.93,
       "_rev": {
         "city": "高雄市",
         "district": "鼓山區",
@@ -6733,31 +6819,50 @@
       "facilities": "羽球場"
     },
     {
-      "id": "ovt-217cb47ae3",
-      "name": "仁武後安羽球館",
+      "id": "ovt-1615e84662",
+      "name": "米特運動館-原南區羽球會館 仁武館24h",
       "city": "高雄市",
       "district": "仁武區",
-      "address": "高雄市仁武區安樂東街",
+      "address": "高雄市仁武區成功路139-3號",
       "tel": "",
-      "lat": 22.70879,
-      "lng": 120.347656,
-      "website": "https://www.facebook.com/190787634289121",
+      "lat": 22.676506,
+      "lng": 120.361115,
+      "website": "https://lihi2.me/Ui4dl",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.94,
+      "confidence": 0.9,
       "_rev": {
         "city": "高雄市",
         "district": "仁武區",
-        "road": "安樂東街"
+        "road": "成功路"
       },
       "kind": "private",
       "rent": "付費",
-      "open": "24/7",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap",
-        "OpenStreetMap"
-      ]
+      "open": "24 小時",
+      "facilities": "羽球場"
+    },
+    {
+      "id": "ovt-67f85d4381",
+      "name": "羽潮羽球運動休閒館-岡山館24H",
+      "city": "高雄市",
+      "district": "岡山區",
+      "address": "高雄市岡山區嘉新西路30巷19號",
+      "tel": "",
+      "lat": 22.804469,
+      "lng": 120.293655,
+      "website": "",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.77,
+      "_rev": {
+        "city": "高雄市",
+        "district": "岡山區",
+        "road": "新樂街"
+      },
+      "kind": "private",
+      "rent": "付費",
+      "open": "24 小時",
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-efc572c39b",
@@ -6771,7 +6876,7 @@
       "website": "https://www.facebook.com/434585646597032",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.74,
+      "confidence": 0.75,
       "_rev": {
         "city": "高雄市",
         "district": "左營區",
@@ -6811,7 +6916,7 @@
       "website": "https://www.facebook.com/210954746124810",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.95,
+      "confidence": 0.96,
       "_rev": {
         "city": "高雄市",
         "district": "苓雅區",
@@ -6834,7 +6939,7 @@
       "website": "https://www.facebook.com/140859482662225",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.88,
+      "confidence": 0.89,
       "_rev": {
         "city": "高雄市",
         "district": "鳳山區",
@@ -6891,7 +6996,7 @@
       "website": "http://www.guenshuei.com.tw/SHIDA/index.html",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 1.0,
       "_rev": {
         "city": "屏東縣",
         "district": "",
@@ -6900,10 +7005,30 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
+    },
+    {
+      "id": "ovt-1ceeb746c8",
+      "name": "屏東禾松羽球館",
+      "city": "屏東縣",
+      "district": "",
+      "address": "屏東縣華貴路28號",
+      "tel": "0988650887",
+      "lat": 22.685871,
+      "lng": 120.506912,
+      "website": "https://www.facebook.com/1173290992532538",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.49,
+      "_rev": {
+        "city": "屏東縣",
+        "district": "",
+        "road": "華貴路"
+      },
+      "kind": "private",
+      "rent": "付費",
+      "open": "",
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-38561a6b47",
@@ -6917,7 +7042,7 @@
       "website": "https://lin.ee/uaiA4V7",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.93,
+      "confidence": 0.95,
       "_rev": {
         "city": "屏東縣",
         "district": "",
@@ -6940,7 +7065,7 @@
       "website": "https://www.facebook.com/556653837525897",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.77,
+      "confidence": 0.81,
       "_rev": {
         "city": "屏東縣",
         "district": "",
@@ -6963,11 +7088,34 @@
       "website": "https://www.facebook.com/100376995870646",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.54,
+      "confidence": 0.61,
       "_rev": {
         "city": "屏東縣",
         "district": "",
         "road": "大成路"
+      },
+      "kind": "private",
+      "rent": "付費",
+      "open": "",
+      "facilities": "羽球場"
+    },
+    {
+      "id": "ovt-8fcc1b7c62",
+      "name": "共和社區羽球館",
+      "city": "屏東縣",
+      "district": "東港鎮",
+      "address": "屏東縣東港鎮共和街",
+      "tel": "",
+      "lat": 22.46395,
+      "lng": 120.453041,
+      "website": "https://www.facebook.com/215379145145578",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.7,
+      "_rev": {
+        "city": "屏東縣",
+        "district": "",
+        "road": "共和街"
       },
       "kind": "private",
       "rent": "付費",
@@ -6986,7 +7134,7 @@
       "website": "https://www.facebook.com/102088407024674",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.91,
+      "confidence": 0.94,
       "_rev": {
         "city": "屏東縣",
         "district": "",
@@ -7018,6 +7166,29 @@
       "sourceName": "OpenStreetMap"
     },
     {
+      "id": "ovt-38bdeb56e8",
+      "name": "TRUEiin初應羽球概念館",
+      "city": "宜蘭縣",
+      "district": "宜蘭市",
+      "address": "宜蘭縣宜蘭市嵐峰路一段104號",
+      "tel": "0965015600",
+      "lat": 24.742374,
+      "lng": 121.753326,
+      "website": "https://www.facebook.com/1405180879787286",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.9,
+      "_rev": {
+        "city": "宜蘭縣",
+        "district": "",
+        "road": "嵐峰路一段"
+      },
+      "kind": "private",
+      "rent": "付費",
+      "open": "",
+      "facilities": "羽球場"
+    },
+    {
       "id": "ovt-9ae3bd1c96",
       "name": "東峰羽球館",
       "city": "宜蘭縣",
@@ -7029,7 +7200,7 @@
       "website": "https://www.facebook.com/656025100933779",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.7,
+      "confidence": 0.74,
       "_rev": {
         "city": "宜蘭縣",
         "district": "",
@@ -7078,7 +7249,7 @@
       "website": "https://www.facebook.com/201892899851512",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.95,
+      "confidence": 0.96,
       "_rev": {
         "city": "花蓮縣",
         "district": "",
@@ -7101,34 +7272,11 @@
       "website": "https://vip.hengfu-i.com/index.php?dr_idno=60246067",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.73,
+      "confidence": 0.81,
       "_rev": {
         "city": "花蓮縣",
         "district": "",
         "road": "民治路"
-      },
-      "kind": "private",
-      "rent": "付費",
-      "open": "",
-      "facilities": "羽球場"
-    },
-    {
-      "id": "ovt-d3823ba7fd",
-      "name": "台東東海羽球館",
-      "city": "臺東縣",
-      "district": "臺東市",
-      "address": "臺東縣臺東市中華路二段17號",
-      "tel": "089345374",
-      "lat": 22.760279,
-      "lng": 121.159065,
-      "website": "https://www.facebook.com/136552089746230",
-      "source": "https://overturemaps.org/",
-      "sourceName": "Overture Maps",
-      "confidence": 0.98,
-      "_rev": {
-        "city": "臺東縣",
-        "district": "",
-        "road": "中華路一段"
       },
       "kind": "private",
       "rent": "付費",
@@ -7147,7 +7295,7 @@
       "website": "https://www.facebook.com/101344921336035",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.95,
+      "confidence": 0.96,
       "_rev": {
         "city": "臺東縣",
         "district": "",
@@ -7156,10 +7304,7 @@
       "kind": "private",
       "rent": "付費",
       "open": "",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "facilities": "羽球場"
     },
     {
       "id": "ovt-91926832c9",
@@ -7173,7 +7318,7 @@
       "website": "https://www.facebook.com/105361384935974",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "臺東縣",
         "district": "",
@@ -7181,11 +7326,31 @@
       },
       "kind": "private",
       "rent": "付費",
-      "open": "24/7",
-      "facilities": "羽球場",
-      "alsoIn": [
-        "OpenStreetMap"
-      ]
+      "open": "",
+      "facilities": "羽球場"
+    },
+    {
+      "id": "ovt-8ffe418c06",
+      "name": "冠城羽球館",
+      "city": "金門縣",
+      "district": "金城鎮",
+      "address": "金門縣金城鎮環島西路一段216巷11弄1之1號",
+      "tel": "0933023820",
+      "lat": 24.423246,
+      "lng": 118.318825,
+      "website": "https://www.facebook.com/1195326203658328",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.53,
+      "_rev": {
+        "city": "金門縣",
+        "district": "",
+        "road": "環島西路一段"
+      },
+      "kind": "private",
+      "rent": "付費",
+      "open": "",
+      "facilities": "羽球場"
     }
   ]
 }

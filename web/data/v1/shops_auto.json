@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T16:32:16+08:00",
+  "updatedAt": "2026-12-21T06:09:46+08:00",
   "source": "Overture Maps",
   "items": [
     {
@@ -14,7 +14,7 @@
       "website": "https://reurl.cc/4Qzo7L",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "臺北市",
         "district": "中山區",
@@ -74,7 +74,7 @@
       "website": "https://www.liyangsports.com/zh-TW",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.9,
+      "confidence": 0.92,
       "_rev": {
         "city": "臺北市",
         "district": "大同區",
@@ -94,7 +94,7 @@
       "website": "https://www.jnice.com.tw/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.88,
+      "confidence": 0.93,
       "_rev": {
         "city": "臺北市",
         "district": "大安區",
@@ -114,7 +114,7 @@
       "website": "https://www.facebook.com/205415002994957",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "臺北市",
         "district": "大安區",
@@ -149,12 +149,12 @@
       "district": "萬華區",
       "address": "臺北市萬華區西藏路146號",
       "tel": "0223027323",
-      "lat": 25.030128,
-      "lng": 121.503853,
+      "lat": 25.029978,
+      "lng": 121.503922,
       "website": "https://www.instagram.com/speedy_x_timely/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.83,
+      "confidence": 0.82,
       "_rev": {
         "city": "臺北市",
         "district": "萬華區",
@@ -174,7 +174,7 @@
       "website": "https://www.facebook.com/228077344517433",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.9,
+      "confidence": 0.92,
       "_rev": {
         "city": "臺北市",
         "district": "萬華區",
@@ -194,7 +194,7 @@
       "website": "https://web.hocom.tw/h/?key=107ky",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.96,
       "_rev": {
         "city": "新北市",
         "district": "三峽區",
@@ -214,7 +214,7 @@
       "website": "https://www.facebook.com/377460689380362",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.66,
+      "confidence": 0.69,
       "_rev": {
         "city": "新北市",
         "district": "三重區",
@@ -254,7 +254,7 @@
       "website": "https://www.bestline.com.tw/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.86,
+      "confidence": 0.84,
       "_rev": {
         "city": "新北市",
         "district": "新店區",
@@ -274,7 +274,7 @@
       "website": "https://www.facebook.com/148938579192937",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.88,
+      "confidence": 0.87,
       "_rev": {
         "city": "新北市",
         "district": "新莊區",
@@ -294,7 +294,7 @@
       "website": "https://www.facebook.com/1569463966442876",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "新北市",
         "district": "新莊區",
@@ -354,7 +354,7 @@
       "website": "https://www.instagram.com/lininghunter?igsh=ZmZybGRzZ2lpaW81&utm_source=qr",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.92,
+      "confidence": 0.93,
       "_rev": {
         "city": "桃園市",
         "district": "",
@@ -367,14 +367,14 @@
       "name": "PoLar 伯樂羽球工作室",
       "city": "桃園市",
       "district": "楊梅區",
-      "address": "桃園市楊梅區永美路",
+      "address": "桃園市楊梅區永美路304之1號",
       "tel": "034816806",
       "lat": 24.917763,
-      "lng": 121.182259,
+      "lng": 121.182159,
       "website": "https://liff.line.me/1645278921-kWRPP32q/?accountId=880omnem",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.55,
+      "confidence": 0.6,
       "_rev": {
         "city": "桃園市",
         "district": "",
@@ -394,7 +394,7 @@
       "website": "https://www.facebook.com/431426433726162",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.71,
+      "confidence": 0.72,
       "_rev": {
         "city": "桃園市",
         "district": "",
@@ -434,7 +434,7 @@
       "website": "https://www.facebook.com/1464463817200001",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "新竹市",
         "district": "東區",
@@ -474,7 +474,7 @@
       "website": "https://www.facebook.com/1411438032451691",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.92,
+      "confidence": 0.95,
       "_rev": {
         "city": "新竹縣",
         "district": "竹北市",
@@ -494,7 +494,7 @@
       "website": "https://www.liningtw.com/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.94,
+      "confidence": 0.97,
       "_rev": {
         "city": "新竹縣",
         "district": "竹北市",
@@ -514,7 +514,7 @@
       "website": "https://www.facebook.com/319341844798791",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.93,
+      "confidence": 0.96,
       "_rev": {
         "city": "新竹縣",
         "district": "竹東鎮",
@@ -534,7 +534,7 @@
       "website": "https://www.facebook.com/107331417572814",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.94,
+      "confidence": 0.95,
       "_rev": {
         "city": "苗栗縣",
         "district": "",
@@ -554,7 +554,7 @@
       "website": "https://www.instagram.com/eyeing_badminton?igsh=OGFldHpmNDVmMGVr",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.81,
+      "confidence": 0.84,
       "_rev": {
         "city": "苗栗縣",
         "district": "",
@@ -574,7 +574,7 @@
       "website": "https://www.facebook.com/383392125590618",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "臺中市",
         "district": "北屯區",
@@ -594,7 +594,7 @@
       "website": "https://www.facebook.com/251564525051046",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.86,
+      "confidence": 0.91,
       "_rev": {
         "city": "臺中市",
         "district": "南區",
@@ -614,7 +614,7 @@
       "website": "https://www.facebook.com/BOSSBADMINTON",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.96,
       "_rev": {
         "city": "臺中市",
         "district": "南屯區",
@@ -634,7 +634,7 @@
       "website": "https://shopee.tw/birdman2023",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.86,
+      "confidence": 0.87,
       "_rev": {
         "city": "臺中市",
         "district": "潭子區",
@@ -674,7 +674,7 @@
       "website": "https://www.facebook.com/689104344293905",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.76,
+      "confidence": 0.79,
       "_rev": {
         "city": "臺中市",
         "district": "西區",
@@ -734,7 +734,7 @@
       "website": "https://www.facebook.com/684958481361579",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.58,
+      "confidence": 0.73,
       "_rev": {
         "city": "臺中市",
         "district": "西屯區",
@@ -754,7 +754,7 @@
       "website": "http://tw.user.bid.yahoo.com/tw/booth/Y9626420029",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.84,
+      "confidence": 0.87,
       "_rev": {
         "city": "臺中市",
         "district": "大甲區",
@@ -794,7 +794,7 @@
       "website": "https://www.facebook.com/105760794380629",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.75,
+      "confidence": 0.83,
       "_rev": {
         "city": "彰化縣",
         "district": "",
@@ -811,10 +811,10 @@
       "tel": "0922889901",
       "lat": 24.079252,
       "lng": 120.54171,
-      "website": "http://renyuanliu7.pixnet.net/blog",
+      "website": "https://www.facebook.com/469270776475689",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.88,
+      "confidence": 0.9,
       "_rev": {
         "city": "彰化縣",
         "district": "",
@@ -834,7 +834,7 @@
       "website": "https://page.line.me/006oxgne",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.65,
+      "confidence": 0.66,
       "_rev": {
         "city": "雲林縣",
         "district": "",
@@ -874,11 +874,51 @@
       "website": "https://www.facebook.com/180551031816267",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.84,
+      "confidence": 0.86,
       "_rev": {
         "city": "嘉義市",
         "district": "西區",
         "road": "北鎮街"
+      },
+      "services": []
+    },
+    {
+      "id": "ovt-162da890ef",
+      "name": "欣進羽球用品專賣店",
+      "city": "嘉義市",
+      "district": "東區",
+      "address": "嘉義市東區大雅路二段237號",
+      "tel": "",
+      "lat": 23.477875,
+      "lng": 120.477135,
+      "website": "",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.77,
+      "_rev": {
+        "city": "嘉義市",
+        "district": "東區",
+        "road": "大雅路二段"
+      },
+      "services": []
+    },
+    {
+      "id": "ovt-90bf388ea8",
+      "name": "嘉友體育用品社-羽球專賣店",
+      "city": "嘉義市",
+      "district": "西區",
+      "address": "嘉義市西區青年街27號",
+      "tel": "",
+      "lat": 23.468925,
+      "lng": 120.437157,
+      "website": "",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.77,
+      "_rev": {
+        "city": "嘉義市",
+        "district": "西區",
+        "road": "青年街35巷"
       },
       "services": []
     },
@@ -894,7 +934,7 @@
       "website": "https://www.facebook.com/677506525602908",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "臺南市",
         "district": "北區",
@@ -936,13 +976,35 @@
       "website": "https://www.facebook.com/703310373345887",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "臺南市",
         "district": "安平區",
         "road": "健康路三段"
       },
       "services": []
+    },
+    {
+      "id": "ovt-5c2ceed3aa",
+      "name": "森羽Senyu｜羽球專賣・專業穿線",
+      "city": "臺南市",
+      "district": "新市",
+      "address": "臺南市新市富林路513號1樓",
+      "tel": "065890983",
+      "lat": 23.078327,
+      "lng": 120.288048,
+      "website": "https://www.instagram.com/senyu.badminton/?hl=zh-tw",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.47,
+      "_rev": {
+        "city": "臺南市",
+        "district": "",
+        "road": "富林路"
+      },
+      "services": [
+        "穿線"
+      ]
     },
     {
       "id": "ovt-a5d097b650",
@@ -956,7 +1018,7 @@
       "website": "https://www.facebook.com/106136045135834",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.9,
+      "confidence": 0.93,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -976,7 +1038,7 @@
       "website": "https://www.facebook.com/103770018091692",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "臺南市",
         "district": "東區",
@@ -996,7 +1058,7 @@
       "website": "https://www.facebook.com/309694733096137",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -1036,7 +1098,7 @@
       "website": "https://www.facebook.com/100729335712142",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.71,
+      "confidence": 0.94,
       "_rev": {
         "city": "高雄市",
         "district": "三民區",
@@ -1056,7 +1118,7 @@
       "website": "https://www.facebook.com/250502634972956",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.93,
+      "confidence": 0.95,
       "_rev": {
         "city": "高雄市",
         "district": "三民區",
@@ -1076,7 +1138,7 @@
       "website": "https://www.facebook.com/486434778774663",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.91,
+      "confidence": 0.92,
       "_rev": {
         "city": "高雄市",
         "district": "三民區",
@@ -1118,7 +1180,7 @@
       "website": "https://shopee.tw/chengdawei?smtt=0.0.9",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.94,
+      "confidence": 0.95,
       "_rev": {
         "city": "高雄市",
         "district": "前鎮區",
@@ -1138,7 +1200,7 @@
       "website": "https://page.line.me/634pqahz",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.91,
+      "confidence": 0.93,
       "_rev": {
         "city": "高雄市",
         "district": "楠梓區",
@@ -1158,7 +1220,7 @@
       "website": "https://shopee.tw/weiweichiachia?smtt=0.0.9",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "高雄市",
         "district": "楠梓區",
@@ -1178,7 +1240,7 @@
       "website": "https://www.facebook.com/104501151681996",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "_rev": {
         "city": "高雄市",
         "district": "苓雅區",
@@ -1198,7 +1260,7 @@
       "website": "https://www.facebook.com/310525142388217",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.66,
+      "confidence": 0.68,
       "_rev": {
         "city": "高雄市",
         "district": "苓雅區",
@@ -1218,7 +1280,7 @@
       "website": "https://www.facebook.com/401134886603685",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.78,
+      "confidence": 0.84,
       "_rev": {
         "city": "高雄市",
         "district": "苓雅區",
@@ -1258,7 +1320,7 @@
       "website": "https://www.facebook.com/149132708578963",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "高雄市",
         "district": "鳳山區",
@@ -1278,7 +1340,7 @@
       "website": "https://www.facebook.com/Wstudio.TWofficial",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.92,
+      "confidence": 0.96,
       "_rev": {
         "city": "高雄市",
         "district": "鹽埕區",
@@ -1321,7 +1383,7 @@
       "website": "https://www.facebook.com/104375079184585",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.87,
+      "confidence": 0.9,
       "_rev": {
         "city": "高雄市",
         "district": "仁武區",
@@ -1341,7 +1403,7 @@
       "website": "https://www.facebook.com/236346503410629",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.88,
+      "confidence": 0.89,
       "_rev": {
         "city": "屏東縣",
         "district": "",
@@ -1361,7 +1423,7 @@
       "website": "https://shopee.tw/windy8410055",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.82,
+      "confidence": 0.83,
       "_rev": {
         "city": "屏東縣",
         "district": "",
@@ -1401,7 +1463,7 @@
       "website": "https://www.facebook.com/102295005049923",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.89,
+      "confidence": 0.9,
       "_rev": {
         "city": "宜蘭縣",
         "district": "",
@@ -1421,7 +1483,7 @@
       "website": "https://www.facebook.com/1006295272713976",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.9,
+      "confidence": 0.93,
       "_rev": {
         "city": "宜蘭縣",
         "district": "",
@@ -1441,7 +1503,7 @@
       "website": "http://fb.me/Daniel620505",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.91,
+      "confidence": 0.94,
       "_rev": {
         "city": "花蓮縣",
         "district": "",
@@ -1461,7 +1523,7 @@
       "website": "https://www.facebook.com/272219924635899",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.84,
+      "confidence": 0.87,
       "_rev": {
         "city": "花蓮縣",
         "district": "",
@@ -1481,7 +1543,7 @@
       "website": "http://facebook.com/HESHENGbadminton",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.93,
+      "confidence": 0.95,
       "_rev": {
         "city": "澎湖縣",
         "district": "",

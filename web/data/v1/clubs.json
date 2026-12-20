@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T16:32:16+08:00",
+  "updatedAt": "2026-12-21T06:09:46+08:00",
   "source": "Overture Maps",
   "items": [
     {
@@ -14,11 +14,31 @@
       "website": "http://www.tsbadminton.url.tw/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.46,
+      "confidence": 0.51,
       "_rev": {
         "city": "臺北市",
         "district": "中山區",
         "road": "興安街"
+      },
+      "type": "球隊／俱樂部"
+    },
+    {
+      "id": "ovt-0a0232d631",
+      "name": "中華民國羽球協會",
+      "city": "臺北市",
+      "district": "中山區",
+      "address": "臺北市中山區朱崙街20號",
+      "tel": "0287711440",
+      "lat": 25.049885,
+      "lng": 121.53936,
+      "website": "http://www.ctb.org.tw/index.asp",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.49,
+      "_rev": {
+        "city": "臺北市",
+        "district": "中山區",
+        "road": "朱崙街"
       },
       "type": "球隊／俱樂部"
     },
@@ -34,7 +54,7 @@
       "website": "https://www.facebook.com/217956522074307",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.7,
+      "confidence": 0.71,
       "_rev": {
         "city": "臺北市",
         "district": "萬華區",
@@ -74,7 +94,7 @@
       "website": "https://www.facebook.com/632415239949330",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.71,
+      "confidence": 0.79,
       "_rev": {
         "city": "新北市",
         "district": "新莊區",
@@ -94,7 +114,7 @@
       "website": "https://line.me/ti/g2/MYmEKsx8XPQ1rHqX44wvgBdbQKHHtvmU7Yi2fQ?utm_source=invitation&utm_medium=link_copy&utm_campaign=default",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.56,
+      "confidence": 0.52,
       "_rev": {
         "city": "新北市",
         "district": "板橋區",
@@ -114,7 +134,7 @@
       "website": "https://www.facebook.com/1915857041976857",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.67,
+      "confidence": 0.72,
       "_rev": {
         "city": "新北市",
         "district": "林口區",
@@ -134,7 +154,7 @@
       "website": "https://chillbadminton.com.tw/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.74,
+      "confidence": 0.79,
       "_rev": {
         "city": "新北市",
         "district": "樹林區",
@@ -147,10 +167,10 @@
       "name": "奧森羽球學院",
       "city": "新北市",
       "district": "汐止區",
-      "address": "新北市汐止區大同路一段159-1號",
+      "address": "新北市汐止區大同路一段159號",
       "tel": "0226902020",
-      "lat": 25.056568,
-      "lng": 121.632233,
+      "lat": 25.057171,
+      "lng": 121.632103,
       "website": "https://www.facebook.com/335740916284368",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
@@ -174,7 +194,7 @@
       "website": "http://blog.xuite.net/changtengteam/twblog",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.77,
+      "confidence": 0.78,
       "_rev": {
         "city": "新北市",
         "district": "永和區",
@@ -214,7 +234,7 @@
       "website": "https://www.facebook.com/109501107460862",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.54,
+      "confidence": 0.62,
       "_rev": {
         "city": "基隆市",
         "district": "七堵區",
@@ -234,7 +254,7 @@
       "website": "https://www.facebook.com/555897134274635",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.55,
+      "confidence": 0.54,
       "_rev": {
         "city": "基隆市",
         "district": "信義區",
@@ -254,11 +274,31 @@
       "website": "https://www.facebook.com/2062430314077903",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.85,
+      "confidence": 0.89,
       "_rev": {
         "city": "基隆市",
         "district": "信義區",
         "road": "深美街"
+      },
+      "type": "球隊／俱樂部"
+    },
+    {
+      "id": "ovt-07da6b60f8",
+      "name": "欣動羽球",
+      "city": "桃園市",
+      "district": "中壢區",
+      "address": "桃園市中壢區榮民路80號",
+      "tel": "0932274182",
+      "lat": 24.968746,
+      "lng": 121.260544,
+      "website": "https://www.facebook.com/107538301791547",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.92,
+      "_rev": {
+        "city": "桃園市",
+        "district": "",
+        "road": "榮民路"
       },
       "type": "球隊／俱樂部"
     },
@@ -294,11 +334,51 @@
       "website": "https://www.facebook.com/2746430258720010",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.74,
+      "confidence": 0.72,
       "_rev": {
         "city": "桃園市",
         "district": "",
         "road": "內定八街"
+      },
+      "type": "球隊／俱樂部"
+    },
+    {
+      "id": "ovt-be8827d292",
+      "name": "尋羽球",
+      "city": "新竹縣",
+      "district": "新埔鎮",
+      "address": "新竹縣新埔鎮文山路黎頭山段492號",
+      "tel": "0963927580",
+      "lat": 24.830948,
+      "lng": 121.035965,
+      "website": "https://lin.ee/fUiF7XgP",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.6,
+      "_rev": {
+        "city": "新竹縣",
+        "district": "新埔鎮",
+        "road": "文山路犂頭山段"
+      },
+      "type": "球隊／俱樂部"
+    },
+    {
+      "id": "ovt-ba0057de81",
+      "name": "振翔羽球俱樂部",
+      "city": "新竹縣",
+      "district": "湖口鄉",
+      "address": "新竹縣湖口鄉八德路一段238巷16號",
+      "tel": "0928101771",
+      "lat": 24.881491,
+      "lng": 121.030487,
+      "website": "https://line.me/ti/g2/ab_4zgS_7ShUY6kbqYSQqL8NEgVYprvY_Cxj0w?utm_source=invitation&utm_medium=link_copy&utm_campaign=default",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.85,
+      "_rev": {
+        "city": "新竹縣",
+        "district": "湖口鄉",
+        "road": "八德路一段200巷"
       },
       "type": "球隊／俱樂部"
     },
@@ -314,7 +394,7 @@
       "website": "https://www.facebook.com/1590601777837488",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.64,
+      "confidence": 0.62,
       "_rev": {
         "city": "新竹縣",
         "district": "竹北市",
@@ -354,7 +434,7 @@
       "website": "http://www.metropolitan888.com/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "臺中市",
         "district": "北屯區",
@@ -374,7 +454,7 @@
       "website": "https://www.facebook.com/709510766170613",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "臺中市",
         "district": "西屯區",
@@ -394,7 +474,7 @@
       "website": "https://www.facebook.com/1342007082587740",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.72,
+      "confidence": 0.75,
       "_rev": {
         "city": "臺中市",
         "district": "潭子區",
@@ -457,7 +537,7 @@
       "website": "https://www.instagram.com/bloc.114/",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.71,
+      "confidence": 0.78,
       "_rev": {
         "city": "臺南市",
         "district": "",
@@ -486,6 +566,26 @@
       "type": "球隊／俱樂部"
     },
     {
+      "id": "ovt-d0c691552f",
+      "name": "羽龍共舞高雄羽球教學訓練班「甲組 A級教練」",
+      "city": "高雄市",
+      "district": "三民區",
+      "address": "高雄市三民區美術東八街32號",
+      "tel": "0930060911",
+      "lat": 22.658539,
+      "lng": 120.320175,
+      "website": "https://www.facebook.com/553550094810340",
+      "source": "https://overturemaps.org/",
+      "sourceName": "Overture Maps",
+      "confidence": 0.61,
+      "_rev": {
+        "city": "高雄市",
+        "district": "三民區",
+        "road": "大昌一路302巷15弄"
+      },
+      "type": "教學"
+    },
+    {
       "id": "ovt-0e1296b34f",
       "name": "讓羽球飛高雄羽球教學訓練班",
       "city": "高雄市",
@@ -497,7 +597,7 @@
       "website": "https://www.facebook.com/100197569334332",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.49,
+      "confidence": 0.54,
       "_rev": {
         "city": "高雄市",
         "district": "三民區",
@@ -537,7 +637,7 @@
       "website": "https://www.facebook.com/207308429450765",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.57,
+      "confidence": 0.58,
       "_rev": {
         "city": "高雄市",
         "district": "小港區",
@@ -557,7 +657,7 @@
       "website": "https://vip.hengfu-i.com/index.php?dr_idno=96816050",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.98,
+      "confidence": 0.99,
       "_rev": {
         "city": "高雄市",
         "district": "苓雅區",
@@ -577,7 +677,7 @@
       "website": "https://www.facebook.com/111954823597393",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "高雄市",
         "district": "鳥松區",
@@ -587,7 +687,7 @@
     },
     {
       "id": "ovt-18b0bddb85",
-      "name": "羽龍共舞高雄羽球教學訓練班「甲組 A級教練」",
+      "name": "羽龍共舞-高雄羽球教學",
       "city": "高雄市",
       "district": "鼓山區",
       "address": "高雄市鼓山區美術東八街32號",
@@ -597,16 +697,13 @@
       "website": "https://www.facebook.com/553550094810340",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.59,
+      "confidence": 0.63,
       "_rev": {
         "city": "高雄市",
         "district": "鼓山區",
         "road": "美術東八街"
       },
-      "type": "教學",
-      "alsoIn": [
-        "Overture Maps"
-      ]
+      "type": "教學"
     },
     {
       "id": "ovt-2431512e6c",
@@ -629,26 +726,6 @@
       "type": "教學"
     },
     {
-      "id": "ovt-18b89ceede",
-      "name": "五福羽球隊",
-      "city": "高雄市",
-      "district": "鼓山區",
-      "address": "高雄市鼓山區興國路44號",
-      "tel": "",
-      "lat": 22.627211,
-      "lng": 120.276291,
-      "website": "https://www.facebook.com/178049135580162",
-      "source": "https://overturemaps.org/",
-      "sourceName": "Overture Maps",
-      "confidence": 0.72,
-      "_rev": {
-        "city": "高雄市",
-        "district": "鼓山區",
-        "road": "興國路"
-      },
-      "type": "球隊／俱樂部"
-    },
-    {
       "id": "ovt-8f528d53b8",
       "name": "屏縣忠孝羽球隊",
       "city": "屏東縣",
@@ -660,7 +737,7 @@
       "website": "https://www.facebook.com/155524517637978",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.45,
+      "confidence": 0.5,
       "_rev": {
         "city": "屏東縣",
         "district": "",
@@ -680,7 +757,7 @@
       "website": "https://www.facebook.com/590935241264352",
       "source": "https://overturemaps.org/",
       "sourceName": "Overture Maps",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "_rev": {
         "city": "花蓮縣",
         "district": "",
