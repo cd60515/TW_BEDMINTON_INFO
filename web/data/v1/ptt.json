@@ -1,13 +1,22 @@
 {
   "source": "PTT 羽球板",
   "sourceUrl": "https://www.ptt.cc/bbs/Badminton/index.html",
-  "updatedAt": "2026-12-21T13:44:30+08:00",
+  "updatedAt": "2026-12-21T23:29:33+08:00",
   "keepDays": {
     "group": 45,
     "market": 21,
     "news": 14
   },
   "items": [
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1797850211.A.FDB.html",
+      "title": "[新聞] 球王被AI狂電！首局只拿4分　石宇奇慘勝機器人：幾乎沒弱點",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "hihihihehehe",
+      "postedAt": "2026-12-21T18:50:11+08:00"
+    },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1797769193.A.64B.html",
       "title": "[新聞] 下月起羽球改採「15分制」牽制球后安洗瑩",
@@ -214,15 +223,6 @@
       "city": "",
       "author": "adamsuit",
       "postedAt": "2026-12-07T09:19:36+08:00"
-    },
-    {
-      "url": "https://www.ptt.cc/bbs/Badminton/M.1796549466.A.D6B.html",
-      "title": "[新聞] 市長用李洋類比林廷翰　張之豪吐槽「一為",
-      "tag": "新聞",
-      "cat": "news",
-      "city": "",
-      "author": "charles0939",
-      "postedAt": "2026-12-06T17:31:06+08:00"
     },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1795399063.A.D90.html",
