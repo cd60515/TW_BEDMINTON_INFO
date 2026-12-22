@@ -1,7 +1,7 @@
 {
   "source": "PTT 羽球板",
   "sourceUrl": "https://www.ptt.cc/bbs/Badminton/index.html",
-  "updatedAt": "2026-12-22T08:39:53+08:00",
+  "updatedAt": "2026-12-22T22:07:18+08:00",
   "keepDays": {
     "group": 45,
     "market": 21,
@@ -214,15 +214,6 @@
       "city": "",
       "author": "charles0939",
       "postedAt": "2026-12-08T20:37:03+08:00"
-    },
-    {
-      "url": "https://www.ptt.cc/bbs/Badminton/M.1796606376.A.8C7.html",
-      "title": "[Live] 2026 杭州年終小組賽及晚宴頒獎典禮",
-      "tag": "Live",
-      "cat": "news",
-      "city": "",
-      "author": "adamsuit",
-      "postedAt": "2026-12-07T09:19:36+08:00"
     },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1795399063.A.D90.html",
