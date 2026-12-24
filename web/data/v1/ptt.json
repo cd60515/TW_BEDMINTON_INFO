@@ -1,13 +1,22 @@
 {
   "source": "PTT 羽球板",
   "sourceUrl": "https://www.ptt.cc/bbs/Badminton/index.html",
-  "updatedAt": "2026-12-24T21:57:26+08:00",
+  "updatedAt": "2026-12-25T06:58:29+08:00",
   "keepDays": {
     "group": 45,
     "market": 21,
     "news": 14
   },
   "items": [
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1798126071.A.650.html",
+      "title": "[新聞] 「麟榤配」拆夥後重新出發　邱相榤首談",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "iamshana",
+      "postedAt": "2026-12-24T23:27:51+08:00"
+    },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1797850211.A.FDB.html",
       "title": "[新聞] 球王被AI狂電！首局只拿4分　石宇奇慘勝機器人：幾乎沒弱點",
@@ -178,15 +187,6 @@
       "city": "",
       "author": "charles0939",
       "postedAt": "2026-12-10T17:44:00+08:00"
-    },
-    {
-      "url": "https://www.ptt.cc/bbs/Badminton/M.1796833187.A.F20.html",
-      "title": "[新聞] 安洗瑩拚「單季12冠」　羽球年終賽首戰41",
-      "tag": "新聞",
-      "cat": "news",
-      "city": "",
-      "author": "charles0939",
-      "postedAt": "2026-12-10T00:19:47+08:00"
     },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1795399063.A.D90.html",
