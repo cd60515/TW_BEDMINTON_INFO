@@ -1,7 +1,7 @@
 {
   "source": "PTT 羽球板",
   "sourceUrl": "https://www.ptt.cc/bbs/Badminton/index.html",
-  "updatedAt": "2026-12-26T13:57:32+08:00",
+  "updatedAt": "2026-12-26T21:11:25+08:00",
   "keepDays": {
     "group": 45,
     "market": 21,
@@ -151,24 +151,6 @@
       "city": "",
       "author": "charles0939",
       "postedAt": "2026-12-11T21:30:44+08:00"
-    },
-    {
-      "url": "https://www.ptt.cc/bbs/Badminton/M.1796986761.A.250.html",
-      "title": "[新聞] 輸在對手研究太透徹　挑戰紀錄失敗「球后",
-      "tag": "新聞",
-      "cat": "news",
-      "city": "",
-      "author": "charles0939",
-      "postedAt": "2026-12-11T18:59:21+08:00"
-    },
-    {
-      "url": "https://www.ptt.cc/bbs/Badminton/M.1796983657.A.1E3.html",
-      "title": "[新聞] 安洗瑩57連勝告終 「辛苦建立的紀錄崩",
-      "tag": "新聞",
-      "cat": "news",
-      "city": "",
-      "author": "iamshana",
-      "postedAt": "2026-12-11T18:07:37+08:00"
     },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1795399063.A.D90.html",
