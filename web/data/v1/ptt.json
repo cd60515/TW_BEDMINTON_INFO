@@ -1,13 +1,22 @@
 {
   "source": "PTT 羽球板",
   "sourceUrl": "https://www.ptt.cc/bbs/Badminton/index.html",
-  "updatedAt": "2026-12-27T05:53:55+08:00",
+  "updatedAt": "2026-12-27T13:50:29+08:00",
   "keepDays": {
     "group": 45,
     "market": 21,
     "news": 14
   },
   "items": [
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1798348791.A.A31.html",
+      "title": "[新聞] 要怎麼擊敗安洗瑩？印媒點名巔峰戴資穎",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "iamshana",
+      "postedAt": "2026-12-27T13:19:51+08:00"
+    },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1798126071.A.650.html",
       "title": "[新聞] 「麟榤配」拆夥後重新出發　邱相榤首談",
