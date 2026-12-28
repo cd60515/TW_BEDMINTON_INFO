@@ -1,13 +1,31 @@
 {
   "source": "PTT 羽球板",
   "sourceUrl": "https://www.ptt.cc/bbs/Badminton/index.html",
-  "updatedAt": "2026-12-28T06:45:28+08:00",
+  "updatedAt": "2026-12-28T14:42:54+08:00",
   "keepDays": {
     "group": 45,
     "market": 21,
     "news": 14
   },
   "items": [
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1798424389.A.460.html",
+      "title": "[揪人] 長期（六）蘆洲三民運動中心 1200-1400",
+      "tag": "揪人",
+      "cat": "group",
+      "city": "新北市",
+      "author": "seen",
+      "postedAt": "2026-12-28T10:19:49+08:00",
+      "group": {
+        "weekdays": [
+          6
+        ],
+        "start": "12:00",
+        "end": "14:00",
+        "venue": "蘆洲三民運動中心",
+        "longTerm": true
+      }
+    },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1798348791.A.A31.html",
       "title": "[新聞] 要怎麼擊敗安洗瑩？印媒點名巔峰戴資穎",
