@@ -1,13 +1,22 @@
 {
   "source": "PTT 羽球板",
   "sourceUrl": "https://www.ptt.cc/bbs/Badminton/index.html",
-  "updatedAt": "2026-12-29T15:13:15+08:00",
+  "updatedAt": "2026-12-30T04:00:02+08:00",
   "keepDays": {
     "group": 45,
     "market": 21,
     "news": 14
   },
   "items": [
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1798538727.A.EDA.html",
+      "title": "[新聞] 大爆冷！日本名將山口茜打輸17歲高中生",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "iamshana",
+      "postedAt": "2026-12-29T18:05:27+08:00"
+    },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1798470768.A.EFA.html",
       "title": "[揪人] 長期(六) 板橋運動中心 1200-1400",
@@ -97,24 +106,6 @@
       "city": "",
       "author": "charles0939",
       "postedAt": "2026-12-17T19:15:55+08:00"
-    },
-    {
-      "url": "https://www.ptt.cc/bbs/Badminton/M.1797257899.A.B6B.html",
-      "title": "[新聞] 中斷57連勝、整季僅2敗都栽在王祉怡",
-      "tag": "新聞",
-      "cat": "news",
-      "city": "",
-      "author": "charles0939",
-      "postedAt": "2026-12-14T22:18:19+08:00"
-    },
-    {
-      "url": "https://www.ptt.cc/bbs/Badminton/M.1797256969.A.A71.html",
-      "title": "[新聞] Out！超級500以上免線審　BWF新規上路ALCS啟用廢除球員挑戰",
-      "tag": "新聞",
-      "cat": "news",
-      "city": "",
-      "author": "hihihihehehe",
-      "postedAt": "2026-12-14T22:02:49+08:00"
     },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1795399063.A.D90.html",
