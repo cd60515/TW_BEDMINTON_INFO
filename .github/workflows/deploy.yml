@@ -33,5 +33,16 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: web
-      - id: deployment
+      # deploy-pages 偶爾在上傳後立刻查不到 artifact（Found 0 artifact(s)），
+      # 失敗時等 30 秒再試一次。
+      - id: deploy_first
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+      - name: Wait before retry
+        if: steps.deploy_first.outcome == 'failure'
+        run: sleep 30
+      - id: deploy_retry
+        if: steps.deploy_first.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+      - id: deployment
+        run: echo "page_url=${{ steps.deploy_retry.outputs.page_url || steps.deploy_first.outputs.page_url }}" >> "$GITHUB_OUTPUT"
