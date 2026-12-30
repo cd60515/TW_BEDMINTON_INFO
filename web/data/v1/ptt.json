@@ -1,13 +1,22 @@
 {
   "source": "PTT 羽球板",
   "sourceUrl": "https://www.ptt.cc/bbs/Badminton/index.html",
-  "updatedAt": "2026-12-30T04:00:02+08:00",
+  "updatedAt": "2026-12-30T14:34:53+08:00",
   "keepDays": {
     "group": 45,
     "market": 21,
     "news": 14
   },
   "items": [
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1798611156.A.067.html",
+      "title": "[新聞] 全日賽驚傳意外！17歲黑馬松本紗季傷退、",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "boards",
+      "postedAt": "2026-12-30T14:12:36+08:00"
+    },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1798538727.A.EDA.html",
       "title": "[新聞] 大爆冷！日本名將山口茜打輸17歲高中生",
