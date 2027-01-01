@@ -1,13 +1,22 @@
 {
   "source": "PTT 羽球板",
   "sourceUrl": "https://www.ptt.cc/bbs/Badminton/index.html",
-  "updatedAt": "2027-01-01T03:53:21+08:00",
+  "updatedAt": "2027-01-01T14:59:10+08:00",
   "keepDays": {
     "group": 45,
     "market": 21,
     "news": 14
   },
   "items": [
+    {
+      "url": "https://www.ptt.cc/bbs/Badminton/M.1798765475.A.3E8.html",
+      "title": "[新聞] 羽球15分新制上路　球后安洗瑩制霸女單面臨挑戰",
+      "tag": "新聞",
+      "cat": "news",
+      "city": "",
+      "author": "hihihihehehe",
+      "postedAt": "2027-01-01T09:04:35+08:00"
+    },
     {
       "url": "https://www.ptt.cc/bbs/Badminton/M.1798611156.A.067.html",
       "title": "[新聞] 全日賽驚傳意外！17歲黑馬松本紗季傷退、",
